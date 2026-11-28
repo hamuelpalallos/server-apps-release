@@ -93,15 +93,15 @@
         ]
       },
       "mac": {
-        "build": 150,
-        "version": "1.0.150",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-150/spoty-150.dmg",
-        "size": 20493590,
-        "sha256": "bac99df3ff9c4c4a44c3515df5252371e157bd624fb175aa827c4d5598dd2171",
-        "date": "2026-11-28T19:32:21.599Z",
-        "commit": "a48593b29d30908cf05f231a4ca805467adeedc9",
+        "build": 151,
+        "version": "1.0.151",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-151/spoty-151.dmg",
+        "size": 20463385,
+        "sha256": "73c969e6814d518233348e7c648521450e3cd74b7b24afa86b6c8f6a1160bc19",
+        "date": "2026-11-28T19:40:31.991Z",
+        "commit": "e0b999630cd43442b0c51025f3e08e5fa48d9724",
         "notes": [
-          "Spoty desktop: mouse back/forward buttons navigate; fix missing space before Settings links (#3)"
+          "Spoty web: recent searches, quick search (⌘K), ⌘L and a Browse button (#4)"
         ]
       }
     }
