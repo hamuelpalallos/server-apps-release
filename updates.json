@@ -67,40 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/spoty-159.apk",
-        "size": 96212879,
-        "sha256": "152614c80bf659b823ac9a0fdadb55002fe2d337c862face2c620d5bfb22aaf4",
-        "date": "2026-11-28T20:45:35.127Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "build": 160,
+        "version": "1.0.160",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.apk",
+        "size": 96213083,
+        "sha256": "26dc127a4ed1aed7982e775d3253465abcdfd5fbeeefdad7f9e7bac6f6a1512a",
+        "date": "2026-11-28T20:56:14.735Z",
+        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
         ]
       },
       "ios": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/spoty-159.ipa",
-        "size": 10110833,
-        "sha256": "175bb84295be61cb9927863887a7fe03bc717b566ef582b17ef5826a570e0ef5",
-        "date": "2026-11-28T20:45:35.268Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "build": 160,
+        "version": "1.0.160",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.ipa",
+        "size": 10110965,
+        "sha256": "26e09ce650e2570d499bb2dce90b8ca9bea865a642e18639eb6e5e0057481aad",
+        "date": "2026-11-28T20:56:14.785Z",
+        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
         ]
       },
       "mac": {
-        "build": 155,
-        "version": "1.0.155",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-155/spoty-155.dmg",
-        "size": 20474018,
-        "sha256": "e78d5e897dd2119ec2b38d5bcc2ed319333353a1ab16296367cb6c71af25dce5",
-        "date": "2026-11-28T20:10:05.869Z",
-        "commit": "fe2a7445cee2974c4e7b46a0e8107ed389e80bd4",
+        "build": 160,
+        "version": "1.0.160",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.dmg",
+        "size": 20496535,
+        "sha256": "e00d657562eca47d629dc5e3c50bf171421b995f3390194a00702c8ea1c43f63",
+        "date": "2026-11-28T20:56:14.835Z",
+        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
         "notes": [
-          "Spoty: the player cover keeps its size while a song loads; Browse is a toggle",
-          "Spoty: skeleton loaders in the shape of each page; mini player cover sized like Apple Music; no list separators"
+          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
         ]
       }
     }
