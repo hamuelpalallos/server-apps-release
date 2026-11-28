@@ -67,41 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 149,
-        "version": "1.0.149",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-149/spoty-149.apk",
-        "size": 96210687,
-        "sha256": "c9948b067be1f300e517b9afe368c09c6b2d085f6802a34d35b6a6e27e045b93",
-        "date": "2026-11-28T19:14:46.540Z",
-        "commit": "08319cacae931f2131ff4ce35149e0c13bac17d0",
+        "build": 152,
+        "version": "1.0.152",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-152/spoty-152.apk",
+        "size": 96210747,
+        "sha256": "277c2613128c101e6d83e44400bfcc26afc94448a6d52d95f91a20de465311dd",
+        "date": "2026-11-28T19:56:36.375Z",
+        "commit": "fe13efa33e7ae2b6b02ecf29f3478234e2a34ce7",
         "notes": [
-          "Spoty: Public playlists are the Spotify mirrors; Server playlists are Jellyfin's own",
-          "Spoty: Server playlists and Public playlists are told apart"
+          "Spoty: your own playlists are recognised again; \"Saved in\" opens at half height in liquid glass"
         ]
       },
       "ios": {
-        "build": 149,
-        "version": "1.0.149",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-149/spoty-149.ipa",
-        "size": 10108622,
-        "sha256": "b405233cd3d2ac3d7e6f3184b9429cf55470b7bee2af24d97eab98eb271aa2a9",
-        "date": "2026-11-28T19:14:46.585Z",
-        "commit": "08319cacae931f2131ff4ce35149e0c13bac17d0",
+        "build": 152,
+        "version": "1.0.152",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-152/spoty-152.ipa",
+        "size": 10108726,
+        "sha256": "6065eeff27290767159f6389d1bb7486211ab96027baa31394025b38ee5c3115",
+        "date": "2026-11-28T19:56:36.433Z",
+        "commit": "fe13efa33e7ae2b6b02ecf29f3478234e2a34ce7",
         "notes": [
-          "Spoty: Public playlists are the Spotify mirrors; Server playlists are Jellyfin's own",
-          "Spoty: Server playlists and Public playlists are told apart"
+          "Spoty: your own playlists are recognised again; \"Saved in\" opens at half height in liquid glass"
         ]
       },
       "mac": {
-        "build": 151,
-        "version": "1.0.151",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-151/spoty-151.dmg",
-        "size": 20463385,
-        "sha256": "73c969e6814d518233348e7c648521450e3cd74b7b24afa86b6c8f6a1160bc19",
-        "date": "2026-11-28T19:40:31.991Z",
-        "commit": "e0b999630cd43442b0c51025f3e08e5fa48d9724",
+        "build": 152,
+        "version": "1.0.152",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-152/spoty-152.dmg",
+        "size": 20467623,
+        "sha256": "4c25170de37e779ed4781a0a67f83c72def775e038b54c2747dc31bcb87e128a",
+        "date": "2026-11-28T19:56:36.484Z",
+        "commit": "fe13efa33e7ae2b6b02ecf29f3478234e2a34ce7",
         "notes": [
-          "Spoty web: recent searches, quick search (⌘K), ⌘L and a Browse button (#4)"
+          "Spoty: your own playlists are recognised again; \"Saved in\" opens at half height in liquid glass"
         ]
       }
     }
