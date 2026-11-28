@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.147",
-          "buildVersion": "147",
-          "date": "2026-11-28T19:02:09Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-147/spoty-147.ipa",
-          "size": 10108497,
-          "localizedDescription": "Spoty: shared playlists are \"Server playlists\", and they lead Home",
+          "version": "1.0.149",
+          "buildVersion": "149",
+          "date": "2026-11-28T19:14:46Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-149/spoty-149.ipa",
+          "size": 10108622,
+          "localizedDescription": "Spoty: Public playlists are the Spotify mirrors; Server playlists are Jellyfin's own\nSpoty: Server playlists and Public playlists are told apart",
           "minOSVersion": "15.0"
         }
       ],
