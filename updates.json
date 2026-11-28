@@ -93,16 +93,15 @@
         ]
       },
       "mac": {
-        "build": 149,
-        "version": "1.0.149",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-149/spoty-149.dmg",
-        "size": 20493154,
-        "sha256": "7a4bf0fc252087bfbf6b29c667c8c32a660bf1b538486946851ae025c201d842",
-        "date": "2026-11-28T19:14:46.632Z",
-        "commit": "08319cacae931f2131ff4ce35149e0c13bac17d0",
+        "build": 150,
+        "version": "1.0.150",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-150/spoty-150.dmg",
+        "size": 20493590,
+        "sha256": "bac99df3ff9c4c4a44c3515df5252371e157bd624fb175aa827c4d5598dd2171",
+        "date": "2026-11-28T19:32:21.599Z",
+        "commit": "a48593b29d30908cf05f231a4ca805467adeedc9",
         "notes": [
-          "Spoty: Public playlists are the Spotify mirrors; Server playlists are Jellyfin's own",
-          "Spoty: Server playlists and Public playlists are told apart"
+          "Spoty desktop: mouse back/forward buttons navigate; fix missing space before Settings links (#3)"
         ]
       }
     }
