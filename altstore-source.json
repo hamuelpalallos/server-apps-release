@@ -1,5 +1,5 @@
 {
-  "name": "Personal apps",
+  "name": "Server apps",
   "identifier": "dev.personal.apps",
   "sourceURL": "https://cdn.jsdelivr.net/gh/hamuelpalallos/server-apps-release@main/altstore-source.json",
   "subtitle": "Spoty, Glance and Butterfly",
@@ -8,19 +8,19 @@
     {
       "name": "Spoty",
       "bundleIdentifier": "dev.personal.spoty",
-      "developerName": "Personal apps",
+      "developerName": "Server apps",
       "subtitle": "Music from your Jellyfin server.",
       "localizedDescription": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.161",
-          "buildVersion": "161",
-          "date": "2026-11-28T21:08:19Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.ipa",
+          "version": "1.0.162",
+          "buildVersion": "162",
+          "date": "2026-11-28T21:23:10Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/spoty-162.ipa",
           "size": 10111199,
-          "localizedDescription": "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)",
+          "localizedDescription": "Rename personal-apps to server-apps",
           "minOSVersion": "15.0"
         }
       ],
@@ -34,19 +34,19 @@
     {
       "name": "Glance",
       "bundleIdentifier": "dev.personal.glance",
-      "developerName": "Personal apps",
+      "developerName": "Server apps",
       "subtitle": "Your Frigate cameras, alerts and detections.",
       "localizedDescription": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.159",
-          "buildVersion": "159",
-          "date": "2026-11-28T20:45:35Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.ipa",
+          "version": "1.0.162",
+          "buildVersion": "162",
+          "date": "2026-11-28T21:23:10Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/glance-162.ipa",
           "size": 10173948,
-          "localizedDescription": "AltStore source: declare each app's privacy permissions and entitlements",
+          "localizedDescription": "Rename personal-apps to server-apps",
           "minOSVersion": "15.0"
         }
       ],
@@ -65,19 +65,19 @@
     {
       "name": "Butterfly",
       "bundleIdentifier": "dev.personal.butterfly",
-      "developerName": "Personal apps",
+      "developerName": "Server apps",
       "subtitle": "Your Butterfly budget and transactions.",
       "localizedDescription": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.159",
-          "buildVersion": "159",
-          "date": "2026-11-28T20:45:35Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.ipa",
+          "version": "1.0.162",
+          "buildVersion": "162",
+          "date": "2026-11-28T21:23:09Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/butterfly-162.ipa",
           "size": 9997925,
-          "localizedDescription": "AltStore source: declare each app's privacy permissions and entitlements",
+          "localizedDescription": "Rename personal-apps to server-apps",
           "minOSVersion": "15.0"
         }
       ],

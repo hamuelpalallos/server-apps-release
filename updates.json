@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.apk",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/butterfly-162.apk",
         "size": 92782752,
-        "sha256": "103bd7ae2fae1789c67548b208f5cb98f49fa9cc19065859140a441eb47f8887",
-        "date": "2026-11-28T20:45:34.946Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "sha256": "dbf43b90c4a0bc06ced3d8368432827ef17923f5d15e5e7b402097c3b6232aa8",
+        "date": "2026-11-28T21:23:09.756Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Rename personal-apps to server-apps"
         ]
       },
       "ios": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.ipa",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/butterfly-162.ipa",
         "size": 9997925,
-        "sha256": "6a4d821162902a4715040bff8c07f90fcfd655f091bed38e240fc590d80dd127",
-        "date": "2026-11-28T20:45:35.174Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "sha256": "74138ee08042b441f683e5f6ed47bd6dd5dbc477e4312bcf73e37429243ab87e",
+        "date": "2026-11-28T21:23:09.973Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Rename personal-apps to server-apps"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.apk",
-        "size": 93373052,
-        "sha256": "ed3d44b23bcee2530d45148ca2dcbf64838891007d0928fc40d791c5f2612b9d",
-        "date": "2026-11-28T20:45:35.043Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/glance-162.apk",
+        "size": 93373048,
+        "sha256": "2fc7572566f0f10da06f035f16ef70edcebf5cd4b634d810b4d7b7a0cffd4a15",
+        "date": "2026-11-28T21:23:09.845Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Rename personal-apps to server-apps"
         ]
       },
       "ios": {
-        "build": 159,
-        "version": "1.0.159",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.ipa",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/glance-162.ipa",
         "size": 10173948,
-        "sha256": "177c60ee77f16a41405f78d0f09698ab6dcf30d0322435bd19ad58e16cfb01a6",
-        "date": "2026-11-28T20:45:35.222Z",
-        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
+        "sha256": "d3dfd0bff233e9e2db54761f89faf9f3f7a1ffdc998d0ff825d3cc60b97364f7",
+        "date": "2026-11-28T21:23:10.019Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "AltStore source: declare each app's privacy permissions and entitlements"
+          "Rename personal-apps to server-apps"
         ]
       }
     },
@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 161,
-        "version": "1.0.161",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.apk",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/spoty-162.apk",
         "size": 96213347,
-        "sha256": "4d0bf9521efbd23cba32ef25e059ecb728e9ff3017adb580e437a03dc879a736",
-        "date": "2026-11-28T21:08:19.580Z",
-        "commit": "90151b640a56c491196c3e6decf33e4f98e367df",
+        "sha256": "714142f8ac14f7269c5c2bc7df76c473a2d53bdd0acf2959d7ddebfeee15a960",
+        "date": "2026-11-28T21:23:09.926Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)"
+          "Rename personal-apps to server-apps"
         ]
       },
       "ios": {
-        "build": 161,
-        "version": "1.0.161",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.ipa",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/spoty-162.ipa",
         "size": 10111199,
-        "sha256": "94bde8f1a03dca95375b64aa4c997854c14f899cd6b5321c88ec59c4a7fbe51d",
-        "date": "2026-11-28T21:08:19.639Z",
-        "commit": "90151b640a56c491196c3e6decf33e4f98e367df",
+        "sha256": "04561a776e19fcc692b1dabf0ae593c34bc6cde21908728e466791fac681dfd3",
+        "date": "2026-11-28T21:23:10.065Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)"
+          "Rename personal-apps to server-apps"
         ]
       },
       "mac": {
-        "build": 160,
-        "version": "1.0.160",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.dmg",
-        "size": 20496535,
-        "sha256": "e00d657562eca47d629dc5e3c50bf171421b995f3390194a00702c8ea1c43f63",
-        "date": "2026-11-28T20:56:14.835Z",
-        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
+        "build": 162,
+        "version": "1.0.162",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-162/spoty-162.dmg",
+        "size": 20473229,
+        "sha256": "ed5ba440253fec7c73f8a6403c6a5b935935468f4b0a1112363a27c4abd4d473",
+        "date": "2026-11-28T21:23:10.117Z",
+        "commit": "e53bbe95e2a2cf6131f9a72c80108920da0d67a8",
         "notes": [
-          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
+          "Rename personal-apps to server-apps"
         ]
       }
     }
