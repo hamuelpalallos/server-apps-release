@@ -67,41 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 146,
-        "version": "1.0.146",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.apk",
-        "size": 96210567,
-        "sha256": "5f4f7847f67e40acc451e1ed4feae3b9e299691a84be2365a805cfb59a3a2f63",
-        "date": "2026-11-28T18:51:35.926Z",
-        "commit": "b4239e6f2ca94c581081ddc4591bd768070ed505",
+        "build": 147,
+        "version": "1.0.147",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-147/spoty-147.apk",
+        "size": 96210563,
+        "sha256": "9cba87339c00f52ab18a993153b9e3b20b4ff7bc30457ac20aa7fe12d5d75d3a",
+        "date": "2026-11-28T19:02:09.491Z",
+        "commit": "91cc455875eb446e07a30bb3081f50a19fc41222",
         "notes": [
-          "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet",
-          "Spoty mobile player: the cover flies between the artwork view and the queue / lyrics header"
+          "Spoty: shared playlists are \"Server playlists\", and they lead Home"
         ]
       },
       "ios": {
-        "build": 146,
-        "version": "1.0.146",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.ipa",
-        "size": 10108501,
-        "sha256": "17b86ffe77b618540e6b79126893938dd8294b4f1df21e76246566d7ad21d889",
-        "date": "2026-11-28T18:51:35.998Z",
-        "commit": "b4239e6f2ca94c581081ddc4591bd768070ed505",
+        "build": 147,
+        "version": "1.0.147",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-147/spoty-147.ipa",
+        "size": 10108497,
+        "sha256": "e87aecc90dc832e1e6f66f1e06d5758772e6bc0ea923332049d7c29e40b72e39",
+        "date": "2026-11-28T19:02:09.547Z",
+        "commit": "91cc455875eb446e07a30bb3081f50a19fc41222",
         "notes": [
-          "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet",
-          "Spoty mobile player: the cover flies between the artwork view and the queue / lyrics header"
+          "Spoty: shared playlists are \"Server playlists\", and they lead Home"
         ]
       },
       "mac": {
-        "build": 143,
-        "version": "1.0.143",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-143/spoty-143.dmg",
-        "size": 20491806,
-        "sha256": "f3f2c0803678ecf2ef8baafcaf9cb360fbfc208a09d626e3e3b6ab4d90b222c2",
-        "date": "2026-11-28T18:37:20.234Z",
-        "commit": "0c922b9c5bd2c651eafd6fe20d734f468ebc0505",
+        "build": 147,
+        "version": "1.0.147",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-147/spoty-147.dmg",
+        "size": 20491141,
+        "sha256": "12d7b8e0732e80e5f8a93fec1374835625b613180d6b402d07318c5c17830569",
+        "date": "2026-11-28T19:02:09.602Z",
+        "commit": "91cc455875eb446e07a30bb3081f50a19fc41222",
         "notes": [
-          "Spoty companion: Spotify mirrors run in the background (fixes the 502 on creating one)"
+          "Spoty: shared playlists are \"Server playlists\", and they lead Home"
         ]
       }
     }

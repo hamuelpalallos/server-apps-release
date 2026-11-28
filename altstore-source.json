@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.146",
-          "buildVersion": "146",
-          "date": "2026-11-28T18:51:35Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.ipa",
-          "size": 10108501,
-          "localizedDescription": "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet\nSpoty mobile player: the cover flies between the artwork view and the queue / lyrics header",
+          "version": "1.0.147",
+          "buildVersion": "147",
+          "date": "2026-11-28T19:02:09Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-147/spoty-147.ipa",
+          "size": 10108497,
+          "localizedDescription": "Spoty: shared playlists are \"Server playlists\", and they lead Home",
           "minOSVersion": "15.0"
         }
       ],
