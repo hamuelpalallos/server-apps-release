@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.155",
-          "buildVersion": "155",
-          "date": "2026-11-28T20:10:05Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-155/spoty-155.ipa",
-          "size": 10110410,
-          "localizedDescription": "Spoty: the player cover keeps its size while a song loads; Browse is a toggle\nSpoty: skeleton loaders in the shape of each page; mini player cover sized like Apple Music; no list separators\nSpoty mobile: swipe the player down to close it, and the mini player up to open it",
+          "version": "1.0.157",
+          "buildVersion": "157",
+          "date": "2026-11-28T20:15:06Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.ipa",
+          "size": 10110833,
+          "localizedDescription": "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS\nSpoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap",
           "minOSVersion": "15.0"
         }
       ],

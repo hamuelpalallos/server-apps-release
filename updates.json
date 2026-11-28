@@ -67,31 +67,29 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 155,
-        "version": "1.0.155",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-155/spoty-155.apk",
-        "size": 96212451,
-        "sha256": "a7c740d739c6d740a2269e8c40c8eb566b0e0cfdfe0673b78d9ef784f606b934",
-        "date": "2026-11-28T20:10:05.772Z",
-        "commit": "fe2a7445cee2974c4e7b46a0e8107ed389e80bd4",
+        "build": 157,
+        "version": "1.0.157",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.apk",
+        "size": 96212879,
+        "sha256": "6bdfc8fc6ef57b41c855cc2d5576bc2cb3197f07071926cc4142d1dc97a53ec1",
+        "date": "2026-11-28T20:15:05.987Z",
+        "commit": "47b23eb3dfaaecc4071f41bf96df04b506ba7b5e",
         "notes": [
-          "Spoty: the player cover keeps its size while a song loads; Browse is a toggle",
-          "Spoty: skeleton loaders in the shape of each page; mini player cover sized like Apple Music; no list separators",
-          "Spoty mobile: swipe the player down to close it, and the mini player up to open it"
+          "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS",
+          "Spoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap"
         ]
       },
       "ios": {
-        "build": 155,
-        "version": "1.0.155",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-155/spoty-155.ipa",
-        "size": 10110410,
-        "sha256": "66f9d5e14b03557901bdb7d74f47b61fb6cc419f82a7a09f321017d21384d91d",
-        "date": "2026-11-28T20:10:05.821Z",
-        "commit": "fe2a7445cee2974c4e7b46a0e8107ed389e80bd4",
+        "build": 157,
+        "version": "1.0.157",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.ipa",
+        "size": 10110833,
+        "sha256": "2f578dadd8ef594fd8553c2f3377f24c9d196a16ebee201fa70fbf7a93c8e545",
+        "date": "2026-11-28T20:15:06.034Z",
+        "commit": "47b23eb3dfaaecc4071f41bf96df04b506ba7b5e",
         "notes": [
-          "Spoty: the player cover keeps its size while a song loads; Browse is a toggle",
-          "Spoty: skeleton loaders in the shape of each page; mini player cover sized like Apple Music; no list separators",
-          "Spoty mobile: swipe the player down to close it, and the mini player up to open it"
+          "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS",
+          "Spoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap"
         ]
       },
       "mac": {
