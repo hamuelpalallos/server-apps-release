@@ -15,18 +15,20 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.157",
-          "buildVersion": "157",
-          "date": "2026-11-28T20:15:06Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.ipa",
+          "version": "1.0.159",
+          "buildVersion": "159",
+          "date": "2026-11-28T20:45:35Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/spoty-159.ipa",
           "size": 10110833,
-          "localizedDescription": "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS\nSpoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap",
+          "localizedDescription": "AltStore source: declare each app's privacy permissions and entitlements",
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Spoty connects to your Jellyfin server on your local network."
+        }
       }
     },
     {
@@ -39,18 +41,25 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.137",
-          "buildVersion": "137",
-          "date": "2026-11-27T00:07:44Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-137/glance-137.ipa",
-          "size": 10173947,
-          "localizedDescription": "Glance: camera list switches use the system's off colour on iOS",
+          "version": "1.0.159",
+          "buildVersion": "159",
+          "date": "2026-11-28T20:45:35Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.ipa",
+          "size": 10173948,
+          "localizedDescription": "AltStore source: declare each app's privacy permissions and entitlements",
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "com.apple.developer.networking.wifi-info"
+        ],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Glance reads the name of your Wi-Fi network (iOS needs location access for that) to use your home address for Frigate when you're home. Your location isn't stored or sent anywhere.",
+          "NSLocalNetworkUsageDescription": "Glance connects to your Frigate server on your local network.",
+          "NSMicrophoneUsageDescription": "Glance uses the microphone for two-way audio, so you can talk through your cameras.",
+          "NSPhotoLibraryAddUsageDescription": "Glance saves snapshots and clips you choose to your photo library."
+        }
       }
     },
     {
@@ -63,18 +72,22 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.136",
-          "buildVersion": "136",
-          "date": "2026-11-27T00:00:09Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/butterfly-136.ipa",
+          "version": "1.0.159",
+          "buildVersion": "159",
+          "date": "2026-11-28T20:45:35Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.ipa",
           "size": 9997925,
-          "localizedDescription": "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)",
+          "localizedDescription": "AltStore source: declare each app's privacy permissions and entitlements",
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSCameraUsageDescription": "Butterfly uses the camera to photograph receipts and fill in transactions.",
+          "NSPhotoLibraryUsageDescription": "Butterfly reads receipt photos you pick to fill in transactions.",
+          "NSLocalNetworkUsageDescription": "Butterfly connects to your server when it runs on your local network."
+        }
       }
     }
   ],

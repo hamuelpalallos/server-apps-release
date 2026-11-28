@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 136,
-        "version": "1.0.136",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/butterfly-136.apk",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.apk",
         "size": 92782752,
-        "sha256": "9ca251c705743765438fcf443f31975a79ec0d87ee038cf26da3d378bf51a101",
-        "date": "2026-11-27T00:00:09.513Z",
-        "commit": "5c685c7d7fbb9c4514f34bab018923cdd81c146a",
+        "sha256": "103bd7ae2fae1789c67548b208f5cb98f49fa9cc19065859140a441eb47f8887",
+        "date": "2026-11-28T20:45:34.946Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       },
       "ios": {
-        "build": 136,
-        "version": "1.0.136",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/butterfly-136.ipa",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/butterfly-159.ipa",
         "size": 9997925,
-        "sha256": "0cd1be38bf72efd6569385d32f8a72ba2ef098cf816f1f172e9554af73812554",
-        "date": "2026-11-27T00:00:09.766Z",
-        "commit": "5c685c7d7fbb9c4514f34bab018923cdd81c146a",
+        "sha256": "6a4d821162902a4715040bff8c07f90fcfd655f091bed38e240fc590d80dd127",
+        "date": "2026-11-28T20:45:35.174Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 137,
-        "version": "1.0.137",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-137/glance-137.apk",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.apk",
         "size": 93373052,
-        "sha256": "7e64e2bd4a1ecc64620bd6bf8bb1e6f7cd57f2de9a714afe3c478480f100babb",
-        "date": "2026-11-27T00:07:43.972Z",
-        "commit": "ee3421c2a43748e1f250da339c38ed0cc4e3b568",
+        "sha256": "ed3d44b23bcee2530d45148ca2dcbf64838891007d0928fc40d791c5f2612b9d",
+        "date": "2026-11-28T20:45:35.043Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Glance: camera list switches use the system's off colour on iOS"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       },
       "ios": {
-        "build": 137,
-        "version": "1.0.137",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-137/glance-137.ipa",
-        "size": 10173947,
-        "sha256": "955dee177c87ab02e8a6d5eccabce204e9b83e8e1948e171d08d4186d4950700",
-        "date": "2026-11-27T00:07:44.034Z",
-        "commit": "ee3421c2a43748e1f250da339c38ed0cc4e3b568",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/glance-159.ipa",
+        "size": 10173948,
+        "sha256": "177c60ee77f16a41405f78d0f09698ab6dcf30d0322435bd19ad58e16cfb01a6",
+        "date": "2026-11-28T20:45:35.222Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Glance: camera list switches use the system's off colour on iOS"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       }
     },
@@ -67,29 +67,27 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 157,
-        "version": "1.0.157",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.apk",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/spoty-159.apk",
         "size": 96212879,
-        "sha256": "6bdfc8fc6ef57b41c855cc2d5576bc2cb3197f07071926cc4142d1dc97a53ec1",
-        "date": "2026-11-28T20:15:05.987Z",
-        "commit": "47b23eb3dfaaecc4071f41bf96df04b506ba7b5e",
+        "sha256": "152614c80bf659b823ac9a0fdadb55002fe2d337c862face2c620d5bfb22aaf4",
+        "date": "2026-11-28T20:45:35.127Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS",
-          "Spoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       },
       "ios": {
-        "build": 157,
-        "version": "1.0.157",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-157/spoty-157.ipa",
+        "build": 159,
+        "version": "1.0.159",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-159/spoty-159.ipa",
         "size": 10110833,
-        "sha256": "2f578dadd8ef594fd8553c2f3377f24c9d196a16ebee201fa70fbf7a93c8e545",
-        "date": "2026-11-28T20:15:06.034Z",
-        "commit": "47b23eb3dfaaecc4071f41bf96df04b506ba7b5e",
+        "sha256": "175bb84295be61cb9927863887a7fe03bc717b566ef582b17ef5826a570e0ef5",
+        "date": "2026-11-28T20:45:35.268Z",
+        "commit": "88109cbcc83f29f23a7ba09153565be89cea6663",
         "notes": [
-          "Spoty mobile player: smooth, interruptible transitions; the grabber matches iOS",
-          "Spoty mobile: the pause / play cover change takes over from where the cover is, so quick taps never snap"
+          "AltStore source: declare each app's privacy permissions and entitlements"
         ]
       },
       "mac": {
