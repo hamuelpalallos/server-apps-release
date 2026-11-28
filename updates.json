@@ -67,27 +67,27 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 160,
-        "version": "1.0.160",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.apk",
-        "size": 96213083,
-        "sha256": "26dc127a4ed1aed7982e775d3253465abcdfd5fbeeefdad7f9e7bac6f6a1512a",
-        "date": "2026-11-28T20:56:14.735Z",
-        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
+        "build": 161,
+        "version": "1.0.161",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.apk",
+        "size": 96213347,
+        "sha256": "4d0bf9521efbd23cba32ef25e059ecb728e9ff3017adb580e437a03dc879a736",
+        "date": "2026-11-28T21:08:19.580Z",
+        "commit": "90151b640a56c491196c3e6decf33e4f98e367df",
         "notes": [
-          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
+          "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)"
         ]
       },
       "ios": {
-        "build": 160,
-        "version": "1.0.160",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.ipa",
-        "size": 10110965,
-        "sha256": "26e09ce650e2570d499bb2dce90b8ca9bea865a642e18639eb6e5e0057481aad",
-        "date": "2026-11-28T20:56:14.785Z",
-        "commit": "4b3527cb3ba1df6a035b2a28995c31cf56d1193a",
+        "build": 161,
+        "version": "1.0.161",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.ipa",
+        "size": 10111199,
+        "sha256": "94bde8f1a03dca95375b64aa4c997854c14f899cd6b5321c88ec59c4a7fbe51d",
+        "date": "2026-11-28T21:08:19.639Z",
+        "commit": "90151b640a56c491196c3e6decf33e4f98e367df",
         "notes": [
-          "Spoty: music stops when you sign out, and an old song can't keep playing in the background"
+          "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)"
         ]
       },
       "mac": {

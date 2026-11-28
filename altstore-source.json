@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.160",
-          "buildVersion": "160",
-          "date": "2026-11-28T20:56:14Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-160/spoty-160.ipa",
-          "size": 10110965,
-          "localizedDescription": "Spoty: music stops when you sign out, and an old song can't keep playing in the background",
+          "version": "1.0.161",
+          "buildVersion": "161",
+          "date": "2026-11-28T21:08:19Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-161/spoty-161.ipa",
+          "size": 10111199,
+          "localizedDescription": "Spoty mobile player: never stranded invisible; smoother slide (no per-frame off-screen rendering)",
           "minOSVersion": "15.0"
         }
       ],
