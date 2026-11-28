@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.142",
-          "buildVersion": "142",
-          "date": "2026-11-28T18:16:48Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-142/spoty-142.ipa",
-          "size": 10107654,
-          "localizedDescription": "Spoty: your playlists are yours; public and Spotify-mirror playlists are read-only, saved with +",
+          "version": "1.0.144",
+          "buildVersion": "144",
+          "date": "2026-11-28T18:44:34Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.ipa",
+          "size": 10108113,
+          "localizedDescription": "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history",
           "minOSVersion": "15.0"
         }
       ],

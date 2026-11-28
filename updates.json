@@ -67,27 +67,27 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 142,
-        "version": "1.0.142",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-142/spoty-142.apk",
-        "size": 96209767,
-        "sha256": "fa38f58607e3cc7f513d7409ac42d3a13ff72778915062522b9d9952046abc10",
-        "date": "2026-11-28T18:16:48.095Z",
-        "commit": "38842e9217b14e1709273f98ec4fe7303d6a2ee5",
+        "build": 144,
+        "version": "1.0.144",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.apk",
+        "size": 96210271,
+        "sha256": "9af7faef8e6e76e3f82d9700c584849f813cc4e1e89665c9c44989ffc8b237e1",
+        "date": "2026-11-28T18:44:34.766Z",
+        "commit": "31c3038a5b719bf3d29ace9996954e46f7a09a7d",
         "notes": [
-          "Spoty: your playlists are yours; public and Spotify-mirror playlists are read-only, saved with +"
+          "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history"
         ]
       },
       "ios": {
-        "build": 142,
-        "version": "1.0.142",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-142/spoty-142.ipa",
-        "size": 10107654,
-        "sha256": "8c62d7558bb2d938f7ba9cc0c0649becaa989cc57deb5607e604eb5f3ce76db2",
-        "date": "2026-11-28T18:16:48.139Z",
-        "commit": "38842e9217b14e1709273f98ec4fe7303d6a2ee5",
+        "build": 144,
+        "version": "1.0.144",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.ipa",
+        "size": 10108113,
+        "sha256": "7ad1cb176f67b55115b36c58eaa3d57152faf242f66b1941f933518f831f0636",
+        "date": "2026-11-28T18:44:34.810Z",
+        "commit": "31c3038a5b719bf3d29ace9996954e46f7a09a7d",
         "notes": [
-          "Spoty: your playlists are yours; public and Spotify-mirror playlists are read-only, saved with +"
+          "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history"
         ]
       },
       "mac": {
