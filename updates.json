@@ -91,15 +91,15 @@
         ]
       },
       "mac": {
-        "build": 142,
-        "version": "1.0.142",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-142/spoty-142.dmg",
-        "size": 20487815,
-        "sha256": "bdca04e41f896ac5a3c231c4476429940195d499d4581a87f8e63356fe0cfdc9",
-        "date": "2026-11-28T18:16:48.185Z",
-        "commit": "38842e9217b14e1709273f98ec4fe7303d6a2ee5",
+        "build": 143,
+        "version": "1.0.143",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-143/spoty-143.dmg",
+        "size": 20491806,
+        "sha256": "f3f2c0803678ecf2ef8baafcaf9cb360fbfc208a09d626e3e3b6ab4d90b222c2",
+        "date": "2026-11-28T18:37:20.234Z",
+        "commit": "0c922b9c5bd2c651eafd6fe20d734f468ebc0505",
         "notes": [
-          "Spoty: your playlists are yours; public and Spotify-mirror playlists are read-only, saved with +"
+          "Spoty companion: Spotify mirrors run in the background (fixes the 502 on creating one)"
         ]
       }
     }
