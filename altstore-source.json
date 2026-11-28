@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.144",
-          "buildVersion": "144",
-          "date": "2026-11-28T18:44:34Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.ipa",
-          "size": 10108113,
-          "localizedDescription": "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history",
+          "version": "1.0.146",
+          "buildVersion": "146",
+          "date": "2026-11-28T18:51:35Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.ipa",
+          "size": 10108501,
+          "localizedDescription": "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet\nSpoty mobile player: the cover flies between the artwork view and the queue / lyrics header",
           "minOSVersion": "15.0"
         }
       ],

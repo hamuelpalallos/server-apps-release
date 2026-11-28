@@ -67,27 +67,29 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 144,
-        "version": "1.0.144",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.apk",
-        "size": 96210271,
-        "sha256": "9af7faef8e6e76e3f82d9700c584849f813cc4e1e89665c9c44989ffc8b237e1",
-        "date": "2026-11-28T18:44:34.766Z",
-        "commit": "31c3038a5b719bf3d29ace9996954e46f7a09a7d",
+        "build": 146,
+        "version": "1.0.146",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.apk",
+        "size": 96210567,
+        "sha256": "5f4f7847f67e40acc451e1ed4feae3b9e299691a84be2365a805cfb59a3a2f63",
+        "date": "2026-11-28T18:51:35.926Z",
+        "commit": "b4239e6f2ca94c581081ddc4591bd768070ed505",
         "notes": [
-          "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history"
+          "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet",
+          "Spoty mobile player: the cover flies between the artwork view and the queue / lyrics header"
         ]
       },
       "ios": {
-        "build": 144,
-        "version": "1.0.144",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-144/spoty-144.ipa",
-        "size": 10108113,
-        "sha256": "7ad1cb176f67b55115b36c58eaa3d57152faf242f66b1941f933518f831f0636",
-        "date": "2026-11-28T18:44:34.810Z",
-        "commit": "31c3038a5b719bf3d29ace9996954e46f7a09a7d",
+        "build": 146,
+        "version": "1.0.146",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-146/spoty-146.ipa",
+        "size": 10108501,
+        "sha256": "17b86ffe77b618540e6b79126893938dd8294b4f1df21e76246566d7ad21d889",
+        "date": "2026-11-28T18:51:35.998Z",
+        "commit": "b4239e6f2ca94c581081ddc4591bd768070ed505",
         "notes": [
-          "Spoty mobile player: the seek slider works again, the controls stay with the queue open, and the queue shows history"
+          "Spoty: mirrors keep updating when Jellyfin refuses the one-call playlist update; \"Saved in\" is a native sheet",
+          "Spoty mobile player: the cover flies between the artwork view and the queue / lyrics header"
         ]
       },
       "mac": {
