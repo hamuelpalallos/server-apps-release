@@ -67,39 +67,43 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 140,
-        "version": "1.0.140",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.apk",
-        "size": 96208875,
-        "sha256": "c15e059e7fc4d8b32554c8af4ff6de6a283bb1accee9457ebd6ba7f2aebc7eea",
-        "date": "2026-11-28T17:41:36.469Z",
-        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
+        "build": 141,
+        "version": "1.0.141",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-141/spoty-141.apk",
+        "size": 96208983,
+        "sha256": "bfd497ce69dfa1ea3be87b492e12fb53dcf1f9a085f6ad821df9fa2161dd70ff",
+        "date": "2026-11-28T18:04:23.907Z",
+        "commit": "0ecca914b004ace97e58ddabbe085c3a5bef7bab",
         "notes": [
-          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
+          "Spoty: the save picker shows the playlists that really hold the song, and opens at the click",
+          "Spoty: shuffle play starts on a random song, not the list's first"
         ]
       },
       "ios": {
-        "build": 140,
-        "version": "1.0.140",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.ipa",
-        "size": 10106776,
-        "sha256": "5a23c1ef96d4f957b7aa90a31a24bf0df5eb89917fd103388bcd983282968c9a",
-        "date": "2026-11-28T17:41:36.552Z",
-        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
+        "build": 141,
+        "version": "1.0.141",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-141/spoty-141.ipa",
+        "size": 10106868,
+        "sha256": "2948df9f8c180fba3cf395a4bbe7b093892f1f4c04c25f376f67fd153c1e56a0",
+        "date": "2026-11-28T18:04:23.977Z",
+        "commit": "0ecca914b004ace97e58ddabbe085c3a5bef7bab",
         "notes": [
-          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
+          "Spoty: the save picker shows the playlists that really hold the song, and opens at the click",
+          "Spoty: shuffle play starts on a random song, not the list's first"
         ]
       },
       "mac": {
-        "build": 140,
-        "version": "1.0.140",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.dmg",
-        "size": 20511343,
-        "sha256": "399460c7cdd46d3364d10fc8e46c8fa7a88eb588a84095af327874043a22738a",
-        "date": "2026-11-28T17:41:36.620Z",
-        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
+        "build": 141,
+        "version": "1.0.141",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-141/spoty-141.dmg",
+        "size": 20513050,
+        "sha256": "472cc75a6680a123f27ac33915f30dd96941ced5614140dc6e0bf9511df681de",
+        "date": "2026-11-28T18:04:24.029Z",
+        "commit": "0ecca914b004ace97e58ddabbe085c3a5bef7bab",
         "notes": [
-          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
+          "Spoty web: Spotify's playlist actions, \"…\" menu, search in playlist and sort",
+          "Spoty: the save picker shows the playlists that really hold the song, and opens at the click",
+          "Spoty: shuffle play starts on a random song, not the list's first"
         ]
       }
     }

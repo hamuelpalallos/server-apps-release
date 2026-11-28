@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.140",
-          "buildVersion": "140",
-          "date": "2026-11-28T17:41:36Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.ipa",
-          "size": 10106776,
-          "localizedDescription": "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels",
+          "version": "1.0.141",
+          "buildVersion": "141",
+          "date": "2026-11-28T18:04:23Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-141/spoty-141.ipa",
+          "size": 10106868,
+          "localizedDescription": "Spoty: the save picker shows the playlists that really hold the song, and opens at the click\nSpoty: shuffle play starts on a random song, not the list's first",
           "minOSVersion": "15.0"
         }
       ],
