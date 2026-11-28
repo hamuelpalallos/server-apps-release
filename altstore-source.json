@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.136",
-          "buildVersion": "136",
-          "date": "2026-11-27T00:00:09Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/spoty-136.ipa",
-          "size": 10102654,
-          "localizedDescription": "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)",
+          "version": "1.0.140",
+          "buildVersion": "140",
+          "date": "2026-11-28T17:41:36Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.ipa",
+          "size": 10106776,
+          "localizedDescription": "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels",
           "minOSVersion": "15.0"
         }
       ],

@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 136,
-        "version": "1.0.136",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/spoty-136.apk",
-        "size": 96205471,
-        "sha256": "fa0c653aead8711c028518253f849ac76f249e8e50f3efc227214cfb35dc1128",
-        "date": "2026-11-27T00:00:09.712Z",
-        "commit": "5c685c7d7fbb9c4514f34bab018923cdd81c146a",
+        "build": 140,
+        "version": "1.0.140",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.apk",
+        "size": 96208875,
+        "sha256": "c15e059e7fc4d8b32554c8af4ff6de6a283bb1accee9457ebd6ba7f2aebc7eea",
+        "date": "2026-11-28T17:41:36.469Z",
+        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
         "notes": [
-          "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)"
+          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
         ]
       },
       "ios": {
-        "build": 136,
-        "version": "1.0.136",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-136/spoty-136.ipa",
-        "size": 10102654,
-        "sha256": "41699fcd82b16030e75c933977a4caee6a1aea3468510646205da455c0852d5a",
-        "date": "2026-11-27T00:00:09.872Z",
-        "commit": "5c685c7d7fbb9c4514f34bab018923cdd81c146a",
+        "build": 140,
+        "version": "1.0.140",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.ipa",
+        "size": 10106776,
+        "sha256": "5a23c1ef96d4f957b7aa90a31a24bf0df5eb89917fd103388bcd983282968c9a",
+        "date": "2026-11-28T17:41:36.552Z",
+        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
         "notes": [
-          "Mobile apps: iOS switches drawn by the system (fixes the grey slab on iOS 26)"
+          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
         ]
       },
       "mac": {
-        "build": 139,
-        "version": "1.0.139",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-139/spoty-139.dmg",
-        "size": 20486080,
-        "sha256": "d591aba2c31c079d45c5cb667e251b543b7ad3ff2f0c2f08aff3d1bb84972558",
-        "date": "2026-11-28T09:04:33.589Z",
-        "commit": "ddaa319f932a26d3fca02c9dd6f4b7aabdf43a6c",
+        "build": 140,
+        "version": "1.0.140",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-140/spoty-140.dmg",
+        "size": 20511343,
+        "sha256": "399460c7cdd46d3364d10fc8e46c8fa7a88eb588a84095af327874043a22738a",
+        "date": "2026-11-28T17:41:36.620Z",
+        "commit": "ef37925daaec0417e08aceadf9f7498bed828015",
         "notes": [
-          "Spoty on the web: spoty.softwarelabs.dev serves the player, with admin pages, sign-up and Spotify mirrors"
+          "Spoty: Apple Music-style mobile player, Spotify-style save (+), web lyrics view and resizable panels"
         ]
       }
     }
