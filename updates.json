@@ -69,61 +69,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/spoty-166.apk",
-        "size": 96218219,
-        "sha256": "d60fc2c8d341524c693492dc340f1a1c6c3b26cad5a5fff9c79f85b503734bd9",
-        "date": "2026-11-29T13:06:47.050Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "build": 167,
+        "version": "1.0.167",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.apk",
+        "size": 96218463,
+        "sha256": "918e412154ec6fc1e27466cb54ce21c85ab0863e41d544bf2f786d97ef14e864",
+        "date": "2026-12-01T05:37:24.820Z",
+        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
         "notes": [
-          "Add Butterfly web app",
-          "Spoty mobile player: progress and volume bars without a knob, as in Apple Music",
-          "Spoty mobile: no grey band on the cover while it flies to the queue",
-          "Spoty mobile: folded tab icon no longer stays over Home after tapping it",
-          "Spoty mobile: only Apple's symbol animations; glass no longer sticks at rest",
-          "Spoty mobile: Liquid Glass the UIKit way (glass container, glass buttons)",
-          "Spoty mobile: smooth fold, steady play icon, white buttons",
-          "Spoty mobile: the tab bar splits in two like Apple Music; mini player always shows",
-          "Spoty mobile: Apple Music's symbol animations on buttons",
-          "Spoty mobile: the tab bar morphs as it folds, as in Apple Music",
-          "Spoty mobile player: Apple Music's button press and bottom row spacing",
-          "Spoty mobile player: Apple Music's cover size and shadow on play / pause"
+          "feat(jellyfin-sdk): find songs by title and artist mixed"
         ]
       },
       "ios": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/spoty-166.ipa",
-        "size": 10116668,
-        "sha256": "fa0a1d7ddca863ddf77d1c8af9b2247e75544fd085b7e10ced9eff57262a4b4f",
-        "date": "2026-11-29T13:06:47.196Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "build": 167,
+        "version": "1.0.167",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.ipa",
+        "size": 10116939,
+        "sha256": "20a5e2f6698aa26a6c0926f289df0d5e34affac0feb8837e849e8d6c7760c4fa",
+        "date": "2026-12-01T05:37:24.865Z",
+        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
         "notes": [
-          "Add Butterfly web app",
-          "Spoty mobile player: progress and volume bars without a knob, as in Apple Music",
-          "Spoty mobile: no grey band on the cover while it flies to the queue",
-          "Spoty mobile: folded tab icon no longer stays over Home after tapping it",
-          "Spoty mobile: only Apple's symbol animations; glass no longer sticks at rest",
-          "Spoty mobile: Liquid Glass the UIKit way (glass container, glass buttons)",
-          "Spoty mobile: smooth fold, steady play icon, white buttons",
-          "Spoty mobile: the tab bar splits in two like Apple Music; mini player always shows",
-          "Spoty mobile: Apple Music's symbol animations on buttons",
-          "Spoty mobile: the tab bar morphs as it folds, as in Apple Music",
-          "Spoty mobile player: Apple Music's button press and bottom row spacing",
-          "Spoty mobile player: Apple Music's cover size and shadow on play / pause"
+          "feat(jellyfin-sdk): find songs by title and artist mixed"
         ]
       },
       "mac": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/spoty-166.dmg",
-        "size": 20496335,
-        "sha256": "fae9bb67eef82b25c69eb2d30ef28cc5c0aacc7b1c0da792d7d5136b1a84590f",
-        "date": "2026-11-29T13:06:47.250Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "build": 167,
+        "version": "1.0.167",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.dmg",
+        "size": 20474486,
+        "sha256": "934c113efe5b6e3c2f53550547e0db14d1c7a58b55791e0175ba0c4766ee1468",
+        "date": "2026-12-01T05:37:24.912Z",
+        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
         "notes": [
-          "Add Butterfly web app"
+          "feat(jellyfin-sdk): find songs by title and artist mixed"
         ]
       }
     }
