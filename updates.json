@@ -93,15 +93,16 @@
         ]
       },
       "mac": {
-        "build": 168,
-        "version": "1.0.168",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.dmg",
-        "size": 20472477,
-        "sha256": "c3d30ed660e8eb7b8757eba9345f7ea7643bdfead36e16f1f70a459f3d465eb8",
-        "date": "2026-12-01T06:13:03.752Z",
-        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
+        "build": 169,
+        "version": "1.0.169",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-169/spoty-169.dmg",
+        "size": 20475464,
+        "sha256": "06d354e8e1e710163baa501a6a579ed281779d589bd4fa8672fb2c521d18282c",
+        "date": "2026-12-01T06:46:55.673Z",
+        "commit": "13107887f26429c06f34b7eda82daf3f554ad476",
         "notes": [
-          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
+          "feat(admin): library totals on the overview",
+          "feat(spoty): playlist requests, approved on their own at half the songs; Update all"
         ]
       }
     }
