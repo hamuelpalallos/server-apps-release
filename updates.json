@@ -69,39 +69,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 167,
-        "version": "1.0.167",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.apk",
-        "size": 96218463,
-        "sha256": "918e412154ec6fc1e27466cb54ce21c85ab0863e41d544bf2f786d97ef14e864",
-        "date": "2026-12-01T05:37:24.820Z",
-        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
+        "build": 168,
+        "version": "1.0.168",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.apk",
+        "size": 96218547,
+        "sha256": "2cccfbde2a8edfb0e7e52e758921a8b2a372cab33da715caa11a70fb0c02d064",
+        "date": "2026-12-01T06:13:03.661Z",
+        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
         "notes": [
-          "feat(jellyfin-sdk): find songs by title and artist mixed"
+          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
         ]
       },
       "ios": {
-        "build": 167,
-        "version": "1.0.167",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.ipa",
-        "size": 10116939,
-        "sha256": "20a5e2f6698aa26a6c0926f289df0d5e34affac0feb8837e849e8d6c7760c4fa",
-        "date": "2026-12-01T05:37:24.865Z",
-        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
+        "build": 168,
+        "version": "1.0.168",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.ipa",
+        "size": 10117015,
+        "sha256": "7594c18d2ade3bd9c3a0aa5ec757bc7fb0602476caf8cadc9f5f8c8a3e08c57e",
+        "date": "2026-12-01T06:13:03.706Z",
+        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
         "notes": [
-          "feat(jellyfin-sdk): find songs by title and artist mixed"
+          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
         ]
       },
       "mac": {
-        "build": 167,
-        "version": "1.0.167",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.dmg",
-        "size": 20474486,
-        "sha256": "934c113efe5b6e3c2f53550547e0db14d1c7a58b55791e0175ba0c4766ee1468",
-        "date": "2026-12-01T05:37:24.912Z",
-        "commit": "8a4dc59e84a72caf263b4a873561c637b5b0020b",
+        "build": 168,
+        "version": "1.0.168",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.dmg",
+        "size": 20472477,
+        "sha256": "c3d30ed660e8eb7b8757eba9345f7ea7643bdfead36e16f1f70a459f3d465eb8",
+        "date": "2026-12-01T06:13:03.752Z",
+        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
         "notes": [
-          "feat(jellyfin-sdk): find songs by title and artist mixed"
+          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
         ]
       }
     }

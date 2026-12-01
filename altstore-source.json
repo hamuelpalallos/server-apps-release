@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.167",
-          "buildVersion": "167",
-          "date": "2026-12-01T05:37:24Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-167/spoty-167.ipa",
-          "size": 10116939,
-          "localizedDescription": "feat(jellyfin-sdk): find songs by title and artist mixed",
+          "version": "1.0.168",
+          "buildVersion": "168",
+          "date": "2026-12-01T06:13:03Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.ipa",
+          "size": 10117015,
+          "localizedDescription": "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads",
           "minOSVersion": "15.0"
         }
       ],
