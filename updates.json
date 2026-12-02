@@ -7,29 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/butterfly-166.apk",
-        "size": 92783064,
-        "sha256": "ee7a5d60c5f447bab6dd3aa5a0c15fe4abdaa793c6b8c9aec7de0b1ca5af5961",
-        "date": "2026-11-29T13:06:46.866Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.apk",
+        "size": 92783068,
+        "sha256": "ee5ac7240a7a296da1a59fb043b5d128080525b567612f71ff7fc61d0fde7e8c",
+        "date": "2026-12-02T02:08:15.773Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "Add Butterfly web app",
-          "Add transaction date filters"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       },
       "ios": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/butterfly-166.ipa",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.ipa",
         "size": 9998215,
-        "sha256": "4ddeea0d3c16c03d1068f28b1d22f511905456c27d8e433dce265b8473426cf6",
-        "date": "2026-11-29T13:06:47.100Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "sha256": "58cebe52c39fc281d8ffebc2ea2bfd1d97f881d54a1e2b5c474f981e3e4e4aae",
+        "date": "2026-12-02T02:08:15.971Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "Add Butterfly web app",
-          "Add transaction date filters"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       }
     },
@@ -39,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/glance-166.apk",
-        "size": 93373040,
-        "sha256": "95335ab5260a488362f7a8078bedce43827a618e3687d28d4dbc05c2ae0ef7b2",
-        "date": "2026-11-29T13:06:46.965Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.apk",
+        "size": 93373044,
+        "sha256": "af08b60f32ffa04846ac65dfd996bfa1d2913cb8da3c5bb65897caeda4bc159b",
+        "date": "2026-12-02T02:08:15.850Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "Add Butterfly web app"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       },
       "ios": {
-        "build": 166,
-        "version": "1.0.166",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/glance-166.ipa",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.ipa",
         "size": 10173948,
-        "sha256": "843f119e527c14a37bd63d1bd4cf244d924ee2f4a4eb408b1228691129e991ec",
-        "date": "2026-11-29T13:06:47.148Z",
-        "commit": "d1a1f0d33d45298bb22a7396e3a10543d8491126",
+        "sha256": "a2a106d4d72db924a3941c167c2bf9b4ee4d58b86b71f949cb01287e8425ef09",
+        "date": "2026-12-02T02:08:16.012Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "Add Butterfly web app"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       }
     },
@@ -69,40 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 168,
-        "version": "1.0.168",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.apk",
-        "size": 96218547,
-        "sha256": "2cccfbde2a8edfb0e7e52e758921a8b2a372cab33da715caa11a70fb0c02d064",
-        "date": "2026-12-01T06:13:03.661Z",
-        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.apk",
+        "size": 96220471,
+        "sha256": "0209a1ce4c9dd14c2bf0fc5c28396085776e5b775b25d06a817f2fa9fdf278ae",
+        "date": "2026-12-02T02:08:15.928Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       },
       "ios": {
-        "build": 168,
-        "version": "1.0.168",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.ipa",
-        "size": 10117015,
-        "sha256": "7594c18d2ade3bd9c3a0aa5ec757bc7fb0602476caf8cadc9f5f8c8a3e08c57e",
-        "date": "2026-12-01T06:13:03.706Z",
-        "commit": "755e0b91d4d146aa827b279a9989f1dc1b79905f",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.ipa",
+        "size": 10119104,
+        "sha256": "35f77b1d23bb2447e9cb8ccf0583f7c92a50d79ff476b89bd765e6f4fd17c050",
+        "date": "2026-12-02T02:08:16.054Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       },
       "mac": {
-        "build": 169,
-        "version": "1.0.169",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-169/spoty-169.dmg",
-        "size": 20475464,
-        "sha256": "06d354e8e1e710163baa501a6a579ed281779d589bd4fa8672fb2c521d18282c",
-        "date": "2026-12-01T06:46:55.673Z",
-        "commit": "13107887f26429c06f34b7eda82daf3f554ad476",
+        "build": 170,
+        "version": "1.0.170",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.dmg",
+        "size": 20481138,
+        "sha256": "dad41302d104ffb90c2f0ef93c46285fc8672fb383382aa7a452b9caf9989af7",
+        "date": "2026-12-02T02:08:16.104Z",
+        "commit": "ac6f6e63e9e37de8ff0eaadd3dc0cc76e34a0fbc",
         "notes": [
-          "feat(admin): library totals on the overview",
-          "feat(spoty): playlist requests, approved on their own at half the songs; Update all"
+          "Spoty: likes that stick, Search again for lyrics, auto-synced timings"
         ]
       }
     }

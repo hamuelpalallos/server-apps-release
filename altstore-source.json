@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.168",
-          "buildVersion": "168",
-          "date": "2026-12-01T06:13:03Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-168/spoty-168.ipa",
-          "size": 10117015,
-          "localizedDescription": "feat(spoty): Apple Music and YouTube Music mirrors, playlist tags, full search results, no duplicate downloads",
+          "version": "1.0.170",
+          "buildVersion": "170",
+          "date": "2026-12-02T02:08:16Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.ipa",
+          "size": 10119104,
+          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.166",
-          "buildVersion": "166",
-          "date": "2026-11-29T13:06:47Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/glance-166.ipa",
+          "version": "1.0.170",
+          "buildVersion": "170",
+          "date": "2026-12-02T02:08:16Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.ipa",
           "size": 10173948,
-          "localizedDescription": "Add Butterfly web app",
+          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.166",
-          "buildVersion": "166",
-          "date": "2026-11-29T13:06:47Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-166/butterfly-166.ipa",
+          "version": "1.0.170",
+          "buildVersion": "170",
+          "date": "2026-12-02T02:08:15Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.ipa",
           "size": 9998215,
-          "localizedDescription": "Add Butterfly web app\nAdd transaction date filters",
+          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
           "minOSVersion": "15.0"
         }
       ],
