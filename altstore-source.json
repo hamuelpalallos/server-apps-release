@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.170",
-          "buildVersion": "170",
-          "date": "2026-12-02T02:08:16Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.ipa",
+          "version": "1.0.171",
+          "buildVersion": "171",
+          "date": "2026-12-03T07:46:17Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.ipa",
           "size": 10119104,
-          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
+          "localizedDescription": "Spoty web: Get the app page and an Install App button",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.170",
-          "buildVersion": "170",
-          "date": "2026-12-02T02:08:16Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.ipa",
+          "version": "1.0.171",
+          "buildVersion": "171",
+          "date": "2026-12-03T07:46:17Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.ipa",
           "size": 10173948,
-          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
+          "localizedDescription": "Spoty web: Get the app page and an Install App button",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.170",
-          "buildVersion": "170",
-          "date": "2026-12-02T02:08:15Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.ipa",
+          "version": "1.0.171",
+          "buildVersion": "171",
+          "date": "2026-12-03T07:46:17Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.ipa",
           "size": 9998215,
-          "localizedDescription": "Spoty: likes that stick, Search again for lyrics, auto-synced timings",
+          "localizedDescription": "Spoty web: Get the app page and an Install App button",
           "minOSVersion": "15.0"
         }
       ],

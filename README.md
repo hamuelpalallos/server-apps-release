@@ -5,9 +5,9 @@ on every build; nothing here is edited by hand.
 
 | App | Android | iPhone | Mac (Apple silicon) |
 | --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.170](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.apk) (92 MB) | 1.0.170 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.ipa), 10 MB) | [Download for Mac 1.0.170](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/spoty-170.dmg) (20 MB) |
-| Glance | [Download APK 1.0.170](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.apk) (89 MB) | 1.0.170 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/glance-170.ipa), 10 MB) | — |
-| Butterfly | [Download APK 1.0.170](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.apk) (88 MB) | 1.0.170 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-170/butterfly-170.ipa), 10 MB) | — |
+| Spoty | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.apk) (92 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.ipa), 10 MB) | [Download for Mac 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.dmg) (20 MB) |
+| Glance | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.apk) (89 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.ipa), 10 MB) | — |
+| Butterfly | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.apk) (88 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.ipa), 10 MB) | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a
   new build is out; Settings → Check for updates checks right away).
