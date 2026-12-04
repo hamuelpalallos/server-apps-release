@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.171",
-          "buildVersion": "171",
-          "date": "2026-12-03T07:46:17Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.ipa",
+          "version": "1.0.172",
+          "buildVersion": "172",
+          "date": "2026-12-04T08:10:41Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.ipa",
           "size": 10119104,
-          "localizedDescription": "Spoty web: Get the app page and an Install App button",
+          "localizedDescription": "Spoty desktop for Windows and Linux",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.171",
-          "buildVersion": "171",
-          "date": "2026-12-03T07:46:17Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.ipa",
+          "version": "1.0.172",
+          "buildVersion": "172",
+          "date": "2026-12-04T08:10:41Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.ipa",
           "size": 10173948,
-          "localizedDescription": "Spoty web: Get the app page and an Install App button",
+          "localizedDescription": "Spoty desktop for Windows and Linux",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.171",
-          "buildVersion": "171",
-          "date": "2026-12-03T07:46:17Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.ipa",
+          "version": "1.0.172",
+          "buildVersion": "172",
+          "date": "2026-12-04T08:10:41Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.ipa",
           "size": 9998215,
-          "localizedDescription": "Spoty web: Get the app page and an Install App button",
+          "localizedDescription": "Spoty desktop for Windows and Linux",
           "minOSVersion": "15.0"
         }
       ],

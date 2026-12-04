@@ -3,16 +3,22 @@
 The newest builds of Spoty, Glance and Butterfly. This page is rewritten by the Release workflow in `server-apps`
 on every build; nothing here is edited by hand.
 
-| App | Android | iPhone | Mac (Apple silicon) |
-| --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.apk) (92 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.ipa), 10 MB) | [Download for Mac 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.dmg) (20 MB) |
-| Glance | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.apk) (89 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.ipa), 10 MB) | — |
-| Butterfly | [Download APK 1.0.171](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.apk) (88 MB) | 1.0.171 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.ipa), 10 MB) | — |
+| App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
+| --- | --- | --- | --- | --- | --- |
+| Spoty | [Download APK 1.0.172](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.apk) (92 MB) | 1.0.172 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.ipa), 10 MB) | [Download for Mac 1.0.172](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.dmg) (20 MB) | not built yet | not built yet |
+| Glance | [Download APK 1.0.172](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.apk) (89 MB) | 1.0.172 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.ipa), 10 MB) | — | — | — |
+| Butterfly | [Download APK 1.0.172](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.apk) (88 MB) | 1.0.172 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.ipa), 10 MB) | — | — | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a
   new build is out; Settings → Check for updates checks right away).
 - **Mac:** open the .dmg and drag Spoty to Applications. The first time, macOS says it can't check the app: open
   System Settings → Privacy & Security → Open Anyway. After that Spoty updates itself (Spoty → Check for Updates…).
+- **Windows:** unzip the download and run Setup.exe. Windows SmartScreen may warn about an unknown publisher (the app
+  isn't signed with a paid certificate): More info → Run anyway. After that Spoty updates itself (File → Check
+  for Updates…).
+- **Linux:** extract the .tar.gz and run `./installer`. It installs to ~/.local/share and adds Spoty to your app
+  menu. It needs WebKitGTK 4.1 (on Ubuntu/Debian: `sudo apt install libwebkit2gtk-4.1-0`). Spoty updates itself
+  (tray icon → Check for Updates…).
 - **iPhone:** add this source once in AltStore or SideStore, then install and update the apps from there:
   `https://cdn.jsdelivr.net/gh/hamuelpalallos/server-apps-release@main/altstore-source.json`
   See [iPhone setup with a free Apple ID](#iphone-setup-with-a-free-apple-id) below.

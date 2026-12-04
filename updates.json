@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.apk",
-        "size": 92783068,
-        "sha256": "32f6a07dca6b74d4cd1c46c1c8d9efba1e1ab38c8f0f152334a6e837bd052f4d",
-        "date": "2026-12-03T07:46:17.524Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.apk",
+        "size": 92783064,
+        "sha256": "ef0830ffba590e913230826dca2fe9442a5029b5529e2918895ad1bc45cdcf5d",
+        "date": "2026-12-04T08:10:41.146Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       },
       "ios": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/butterfly-171.ipa",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.ipa",
         "size": 9998215,
-        "sha256": "9ac178b4d059a0344407b500d9d9d561c5b3c6095968ed7e6211aa97b6ceda20",
-        "date": "2026-12-03T07:46:17.728Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "sha256": "10c0c6464065b3dce3811368857451f3db147ed3ebf93fec81d10650480d60e8",
+        "date": "2026-12-04T08:10:41.347Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.apk",
-        "size": 93373040,
-        "sha256": "fa0b5301dcdd3f54a123cc2a910492e8a42078984a5f3306149521670ee5903e",
-        "date": "2026-12-03T07:46:17.606Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.apk",
+        "size": 93373052,
+        "sha256": "9274a3d7489ce19ec5ad3a058869360abcb71f5460229b2859236690b1bedcad",
+        "date": "2026-12-04T08:10:41.224Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       },
       "ios": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/glance-171.ipa",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.ipa",
         "size": 10173948,
-        "sha256": "1ab586034d222fdd24f133692f49e19bfc8f133e666f1906486cff50fa4d8591",
-        "date": "2026-12-03T07:46:17.773Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "sha256": "29dc77824cf5df348a73a36359665be1595e664f209245a204c6fb0e310e7dc3",
+        "date": "2026-12-04T08:10:41.389Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       }
     },
@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.apk",
-        "size": 96220471,
-        "sha256": "a54d880f3c1ed542d1147dbb1fef3051dd8a5afaa474aec5fee206f959a87150",
-        "date": "2026-12-03T07:46:17.684Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.apk",
+        "size": 96220475,
+        "sha256": "44015bcf1aa633986fa9aedf3c2c34608c37ca94121e5dd77e1e9bf8034a9870",
+        "date": "2026-12-04T08:10:41.304Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       },
       "ios": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.ipa",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.ipa",
         "size": 10119104,
-        "sha256": "cd05c819b5b9b5ad70473f07336afd096e860ddb8c2105a842f6ec68c58cca7b",
-        "date": "2026-12-03T07:46:17.817Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "sha256": "4879baec5b835cc0e97bb4de8957216af31f4343040fdcaaf69139fa4887cb8c",
+        "date": "2026-12-04T08:10:41.431Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       },
       "mac": {
-        "build": 171,
-        "version": "1.0.171",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-171/spoty-171.dmg",
-        "size": 20507448,
-        "sha256": "822d34fa4d0e54aa04fd2df8724287ffee2758c50fae8b1087da405b4e6a941a",
-        "date": "2026-12-03T07:46:17.868Z",
-        "commit": "f93dc78937bf5f5b216d43ec4f871665419aaf9f",
+        "build": 172,
+        "version": "1.0.172",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.dmg",
+        "size": 20489042,
+        "sha256": "56da61b4814fa2ae1e7425f123ce6db12f066a7550cee4761e41808f0c2c2e38",
+        "date": "2026-12-04T08:10:41.477Z",
+        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
         "notes": [
-          "Spoty web: Get the app page and an Install App button"
+          "Spoty desktop for Windows and Linux"
         ]
       }
     }
