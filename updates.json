@@ -91,15 +91,15 @@
         ]
       },
       "mac": {
-        "build": 172,
-        "version": "1.0.172",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.dmg",
-        "size": 20489042,
-        "sha256": "56da61b4814fa2ae1e7425f123ce6db12f066a7550cee4761e41808f0c2c2e38",
-        "date": "2026-12-04T08:10:41.477Z",
-        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
+        "build": 173,
+        "version": "1.0.173",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-173/spoty-173.dmg",
+        "size": 20511281,
+        "sha256": "c1083331631cfb4b1779743a92826b63735246ff14a23df0546fa21166dd414e",
+        "date": "2026-12-04T09:16:10.729Z",
+        "commit": "c111c05645632e52a6d405d55c91c831fb0d6841",
         "notes": [
-          "Spoty desktop for Windows and Linux"
+          "Linux desktop builds can run on your own runner (e.g. TrueNAS SCALE)"
         ]
       }
     }
