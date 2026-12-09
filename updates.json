@@ -91,16 +91,16 @@
         ]
       },
       "mac": {
-        "build": 177,
-        "version": "1.0.177",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.dmg",
-        "size": 20511484,
-        "sha256": "c117c87c78e50dc89febdb380f60ae3e11b292e6defba839a3e35fe6413f6683",
-        "date": "2026-12-09T08:34:56.871Z",
-        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
+        "build": 178,
+        "version": "1.0.178",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-178/spoty-178.dmg",
+        "size": 20517820,
+        "sha256": "5b6d0cdb4c5222248629ca31552b644d751a2339a0b0299122be0bb51de19b39",
+        "date": "2026-12-09T09:06:46.775Z",
+        "commit": "e7e84268c2ebe27dcec6738fa335d1209d638959",
         "notes": [
-          "Spoty web karaoke: labelled vocal slider, and sing through a microphone",
-          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
+          "Spoty web karaoke mic: stop the high-pitched feedback squeal",
+          "Spoty web karaoke mic: lowest delay, no echo, no feedback squeal"
         ]
       }
     }
