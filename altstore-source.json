@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.174",
-          "buildVersion": "174",
-          "date": "2026-12-09T03:45:43Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-174/spoty-174.ipa",
-          "size": 10119817,
-          "localizedDescription": "Spoty: crash reports a phone can send without a cable",
+          "version": "1.0.175",
+          "buildVersion": "175",
+          "date": "2026-12-09T08:09:53Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.ipa",
+          "size": 10122202,
+          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.172",
-          "buildVersion": "172",
-          "date": "2026-12-04T08:10:41Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/glance-172.ipa",
-          "size": 10173948,
-          "localizedDescription": "Spoty desktop for Windows and Linux",
+          "version": "1.0.175",
+          "buildVersion": "175",
+          "date": "2026-12-09T08:09:53Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.ipa",
+          "size": 10173944,
+          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.172",
-          "buildVersion": "172",
-          "date": "2026-12-04T08:10:41Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/butterfly-172.ipa",
-          "size": 9998215,
-          "localizedDescription": "Spoty desktop for Windows and Linux",
+          "version": "1.0.175",
+          "buildVersion": "175",
+          "date": "2026-12-09T08:09:53Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.ipa",
+          "size": 9998205,
+          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
           "minOSVersion": "15.0"
         }
       ],
