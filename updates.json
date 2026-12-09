@@ -67,27 +67,27 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 172,
-        "version": "1.0.172",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.apk",
-        "size": 96220475,
-        "sha256": "44015bcf1aa633986fa9aedf3c2c34608c37ca94121e5dd77e1e9bf8034a9870",
-        "date": "2026-12-04T08:10:41.304Z",
-        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
+        "build": 174,
+        "version": "1.0.174",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-174/spoty-174.apk",
+        "size": 96222319,
+        "sha256": "3840e1d2972879d2b7d15824f7553f8f0f6b3eda36408d739f1de0ab6541b850",
+        "date": "2026-12-09T03:45:42.980Z",
+        "commit": "0a6e9b1f7073da14035b1f5f14c4d0dfb99d4763",
         "notes": [
-          "Spoty desktop for Windows and Linux"
+          "Spoty: crash reports a phone can send without a cable"
         ]
       },
       "ios": {
-        "build": 172,
-        "version": "1.0.172",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-172/spoty-172.ipa",
-        "size": 10119104,
-        "sha256": "4879baec5b835cc0e97bb4de8957216af31f4343040fdcaaf69139fa4887cb8c",
-        "date": "2026-12-04T08:10:41.431Z",
-        "commit": "09af88e93a18994a08fb61424d554a738d0f01fa",
+        "build": 174,
+        "version": "1.0.174",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-174/spoty-174.ipa",
+        "size": 10119817,
+        "sha256": "c47ea3e00a623a83563eea9ae306e117df7b3276f59761b307c2b87aa77cb532",
+        "date": "2026-12-09T03:45:43.036Z",
+        "commit": "0a6e9b1f7073da14035b1f5f14c4d0dfb99d4763",
         "notes": [
-          "Spoty desktop for Windows and Linux"
+          "Spoty: crash reports a phone can send without a cable"
         ]
       },
       "mac": {
