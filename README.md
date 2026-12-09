@@ -5,7 +5,7 @@ on every build; nothing here is edited by hand.
 
 | App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
 | --- | --- | --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.175](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.apk) (92 MB) | 1.0.175 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.ipa), 10 MB) | [Download for Mac 1.0.175](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.dmg) (20 MB) | not built yet | not built yet |
+| Spoty | [Download APK 1.0.177](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.apk) (92 MB) | 1.0.177 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.ipa), 10 MB) | [Download for Mac 1.0.177](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.dmg) (20 MB) | not built yet | not built yet |
 | Glance | [Download APK 1.0.175](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.apk) (89 MB) | 1.0.175 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.ipa), 10 MB) | — | — | — |
 | Butterfly | [Download APK 1.0.175](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.apk) (88 MB) | 1.0.175 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.ipa), 10 MB) | — | — | — |
 

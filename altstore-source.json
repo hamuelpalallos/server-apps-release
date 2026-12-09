@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.175",
-          "buildVersion": "175",
-          "date": "2026-12-09T08:09:53Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.ipa",
-          "size": 10122202,
-          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
+          "version": "1.0.177",
+          "buildVersion": "177",
+          "date": "2026-12-09T08:34:56Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.ipa",
+          "size": 10122170,
+          "localizedDescription": "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header",
           "minOSVersion": "15.0"
         }
       ],

@@ -67,39 +67,40 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.apk",
-        "size": 96224427,
-        "sha256": "b18c9ad480dd6049f0ecd065e6e185de812679070ede962c3ef82718372dd4e8",
-        "date": "2026-12-09T08:09:53.837Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "build": 177,
+        "version": "1.0.177",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.apk",
+        "size": 96224403,
+        "sha256": "4ff83860da30bad4789dcf63d1be757d35dc426c9dae461d4f70cd7118871013",
+        "date": "2026-12-09T08:34:56.762Z",
+        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
         ]
       },
       "ios": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.ipa",
-        "size": 10122202,
-        "sha256": "cb630af42636db0244f8d71dc1ec2738d2bd0a0ceec31adbd65cb16636a403bd",
-        "date": "2026-12-09T08:09:53.984Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "build": 177,
+        "version": "1.0.177",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.ipa",
+        "size": 10122170,
+        "sha256": "553665fa09c26c72fbd94357d274601329aa44b4e73a491a1b5c6577ec4939bd",
+        "date": "2026-12-09T08:34:56.819Z",
+        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
         ]
       },
       "mac": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/spoty-175.dmg",
-        "size": 20511459,
-        "sha256": "b471b99543f2486b2f0d8e3a30a2a6eac32fad77bfe28f791c14d00245dd1b6c",
-        "date": "2026-12-09T08:09:54.038Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "build": 177,
+        "version": "1.0.177",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.dmg",
+        "size": 20511484,
+        "sha256": "c117c87c78e50dc89febdb380f60ae3e11b292e6defba839a3e35fe6413f6683",
+        "date": "2026-12-09T08:34:56.871Z",
+        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty web karaoke: labelled vocal slider, and sing through a microphone",
+          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
         ]
       }
     }
