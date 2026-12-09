@@ -91,15 +91,15 @@
         ]
       },
       "mac": {
-        "build": 181,
-        "version": "1.0.181",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.dmg",
-        "size": 20519607,
-        "sha256": "6017b89f614040b9f68d50ef0174adc5247c7603e2e573802043a7c1c6c15673",
-        "date": "2026-12-09T10:53:58.957Z",
-        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
+        "build": 182,
+        "version": "1.0.182",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-182/spoty-182.dmg",
+        "size": 20520596,
+        "sha256": "b4034b6d7ea0aa456d9ba2514cf9e9114f09052088b5b6d22ae31660e688002c",
+        "date": "2026-12-09T11:06:35.006Z",
+        "commit": "d1dbad1cbdc208302f6a7864b0b9b546c9d30a14",
         "notes": [
-          "Spoty iOS: fix the crash on open (no Unicode property regex)"
+          "Spoty karaoke: faster, prepared ahead, and steadier"
         ]
       }
     }
