@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.180",
-          "buildVersion": "180",
-          "date": "2026-12-09T09:41:35Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.ipa",
-          "size": 10122169,
-          "localizedDescription": "Spoty web karaoke: dynamic autotune on the mic",
+          "version": "1.0.181",
+          "buildVersion": "181",
+          "date": "2026-12-09T10:53:58Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.ipa",
+          "size": 10122264,
+          "localizedDescription": "Spoty iOS: fix the crash on open (no Unicode property regex)",
           "minOSVersion": "15.0"
         }
       ],

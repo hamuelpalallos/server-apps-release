@@ -67,41 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 180,
-        "version": "1.0.180",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.apk",
-        "size": 96224399,
-        "sha256": "78f71f32872208768c46254ef05a29eaf63adbbc515441ca69aa38ca435515e0",
-        "date": "2026-12-09T09:41:35.497Z",
-        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
+        "build": 181,
+        "version": "1.0.181",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.apk",
+        "size": 96224503,
+        "sha256": "145c877961136fded2615c1103b8a7198ae8ae844c9620bbbd69c329b3afc6d7",
+        "date": "2026-12-09T10:53:58.858Z",
+        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
         "notes": [
-          "Spoty web karaoke: dynamic autotune on the mic"
+          "Spoty iOS: fix the crash on open (no Unicode property regex)"
         ]
       },
       "ios": {
-        "build": 180,
-        "version": "1.0.180",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.ipa",
-        "size": 10122169,
-        "sha256": "1c7778a32c5b8de40f746723ac094dd42626af6dab383aa53724efc887ad5a95",
-        "date": "2026-12-09T09:41:35.552Z",
-        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
+        "build": 181,
+        "version": "1.0.181",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.ipa",
+        "size": 10122264,
+        "sha256": "8e5f931b99005bbef7434a03684fb1408fe4e3f5650fdd1fbb535299aeb7fff0",
+        "date": "2026-12-09T10:53:58.910Z",
+        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
         "notes": [
-          "Spoty web karaoke: dynamic autotune on the mic"
+          "Spoty iOS: fix the crash on open (no Unicode property regex)"
         ]
       },
       "mac": {
-        "build": 180,
-        "version": "1.0.180",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.dmg",
-        "size": 20496729,
-        "sha256": "ba2983ee339ca18d2f0564fb23a26158354745812421f29a5acca3016226abb3",
-        "date": "2026-12-09T09:41:35.601Z",
-        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
+        "build": 181,
+        "version": "1.0.181",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.dmg",
+        "size": 20519607,
+        "sha256": "6017b89f614040b9f68d50ef0174adc5247c7603e2e573802043a7c1c6c15673",
+        "date": "2026-12-09T10:53:58.957Z",
+        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
         "notes": [
-          "Spoty web karaoke mic: feedback suppressor with notches",
-          "Spoty web karaoke mic: fix the browser freezing with the mic on",
-          "Spoty web karaoke: dynamic autotune on the mic"
+          "Spoty iOS: fix the crash on open (no Unicode property regex)"
         ]
       }
     }
