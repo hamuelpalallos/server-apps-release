@@ -67,40 +67,41 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 177,
-        "version": "1.0.177",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.apk",
-        "size": 96224403,
-        "sha256": "4ff83860da30bad4789dcf63d1be757d35dc426c9dae461d4f70cd7118871013",
-        "date": "2026-12-09T08:34:56.762Z",
-        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
+        "build": 180,
+        "version": "1.0.180",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.apk",
+        "size": 96224399,
+        "sha256": "78f71f32872208768c46254ef05a29eaf63adbbc515441ca69aa38ca435515e0",
+        "date": "2026-12-09T09:41:35.497Z",
+        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
         "notes": [
-          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
+          "Spoty web karaoke: dynamic autotune on the mic"
         ]
       },
       "ios": {
-        "build": 177,
-        "version": "1.0.177",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.ipa",
-        "size": 10122170,
-        "sha256": "553665fa09c26c72fbd94357d274601329aa44b4e73a491a1b5c6577ec4939bd",
-        "date": "2026-12-09T08:34:56.819Z",
-        "commit": "c70252f8b18ed5e0974b1aa670510c9f2a1dcaeb",
+        "build": 180,
+        "version": "1.0.180",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.ipa",
+        "size": 10122169,
+        "sha256": "1c7778a32c5b8de40f746723ac094dd42626af6dab383aa53724efc887ad5a95",
+        "date": "2026-12-09T09:41:35.552Z",
+        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
         "notes": [
-          "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header"
+          "Spoty web karaoke: dynamic autotune on the mic"
         ]
       },
       "mac": {
-        "build": 178,
-        "version": "1.0.178",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-178/spoty-178.dmg",
-        "size": 20517820,
-        "sha256": "5b6d0cdb4c5222248629ca31552b644d751a2339a0b0299122be0bb51de19b39",
-        "date": "2026-12-09T09:06:46.775Z",
-        "commit": "e7e84268c2ebe27dcec6738fa335d1209d638959",
+        "build": 180,
+        "version": "1.0.180",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.dmg",
+        "size": 20496729,
+        "sha256": "ba2983ee339ca18d2f0564fb23a26158354745812421f29a5acca3016226abb3",
+        "date": "2026-12-09T09:41:35.601Z",
+        "commit": "6407312c8972f5c1d6219c2be870fadef4ae33e3",
         "notes": [
-          "Spoty web karaoke mic: stop the high-pitched feedback squeal",
-          "Spoty web karaoke mic: lowest delay, no echo, no feedback squeal"
+          "Spoty web karaoke mic: feedback suppressor with notches",
+          "Spoty web karaoke mic: fix the browser freezing with the mic on",
+          "Spoty web karaoke: dynamic autotune on the mic"
         ]
       }
     }

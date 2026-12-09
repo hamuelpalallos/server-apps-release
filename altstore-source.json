@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.177",
-          "buildVersion": "177",
-          "date": "2026-12-09T08:34:56Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-177/spoty-177.ipa",
-          "size": 10122170,
-          "localizedDescription": "Spoty karaoke: the vocal slider works while the song is being prepared; status shown in the lyrics header",
+          "version": "1.0.180",
+          "buildVersion": "180",
+          "date": "2026-12-09T09:41:35Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-180/spoty-180.ipa",
+          "size": 10122169,
+          "localizedDescription": "Spoty web karaoke: dynamic autotune on the mic",
           "minOSVersion": "15.0"
         }
       ],
