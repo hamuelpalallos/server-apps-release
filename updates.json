@@ -67,39 +67,44 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.apk",
-        "size": 96224503,
-        "sha256": "868cd87f637ac7d286d621dfb7df1ece1a2746046f358ccc3992422740fa4f54",
-        "date": "2026-12-11T12:02:13.284Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 189,
+        "version": "1.0.189",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.apk",
+        "size": 96224531,
+        "sha256": "1756b75ba58bdaa514a2d3854081b7d92ceb9e39f5837e830e1544a4a5f6449e",
+        "date": "2026-12-11T12:11:23.646Z",
+        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
         ]
       },
       "ios": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.ipa",
-        "size": 10122264,
-        "sha256": "12af7f5209505d90f3d09516d6d3c5fc6bfdde7802e7f4dfe7076e65ee00cd78",
-        "date": "2026-12-11T12:02:13.403Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 189,
+        "version": "1.0.189",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.ipa",
+        "size": 10122286,
+        "sha256": "5a2acae0ce3e6517bd2483fdda2cf1e47d9a7738f9d0a7c56e7713774122c038",
+        "date": "2026-12-11T12:11:23.693Z",
+        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
         ]
       },
       "mac": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.dmg",
-        "size": 27886647,
-        "sha256": "051a5f174ad136db319b9fba28ca72b46edf9b3fdd1722250552e88cecf9f5f5",
-        "date": "2026-12-11T12:02:13.449Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 189,
+        "version": "1.0.189",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.dmg",
+        "size": 27869072,
+        "sha256": "af5c8cee26db17a810ae90782f6d1669c7dbb3b6d216d126d8697301d932e233",
+        "date": "2026-12-11T12:11:23.739Z",
+        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Lyrics: tidy the Sing and Mic controls on phone and desktop",
+          "Spoty web: playing bars that follow the music",
+          "Spoty web on phones: tap a song to play it, play buttons shown, a Now Playing view",
+          "Spoty web: a song you like goes to the top of Liked Songs",
+          "Spoty web: lyrics on phones",
+          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
         ]
       }
     }

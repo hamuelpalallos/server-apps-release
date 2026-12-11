@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.183",
-          "buildVersion": "183",
-          "date": "2026-12-11T12:02:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.ipa",
-          "size": 10122264,
-          "localizedDescription": "Spoty desktop: karaoke on this computer",
+          "version": "1.0.189",
+          "buildVersion": "189",
+          "date": "2026-12-11T12:11:23Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.ipa",
+          "size": 10122286,
+          "localizedDescription": "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers",
           "minOSVersion": "15.0"
         }
       ],
