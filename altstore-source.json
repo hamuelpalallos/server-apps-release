@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.181",
-          "buildVersion": "181",
-          "date": "2026-12-09T10:53:58Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.ipa",
+          "version": "1.0.183",
+          "buildVersion": "183",
+          "date": "2026-12-11T12:02:13Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.ipa",
           "size": 10122264,
-          "localizedDescription": "Spoty iOS: fix the crash on open (no Unicode property regex)",
+          "localizedDescription": "Spoty desktop: karaoke on this computer",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.175",
-          "buildVersion": "175",
-          "date": "2026-12-09T08:09:53Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.ipa",
-          "size": 10173944,
-          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
+          "version": "1.0.183",
+          "buildVersion": "183",
+          "date": "2026-12-11T12:02:13Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.ipa",
+          "size": 10173943,
+          "localizedDescription": "Spoty desktop: karaoke on this computer",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.175",
-          "buildVersion": "175",
-          "date": "2026-12-09T08:09:53Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.ipa",
+          "version": "1.0.183",
+          "buildVersion": "183",
+          "date": "2026-12-11T12:02:13Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.ipa",
           "size": 9998205,
-          "localizedDescription": "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)",
+          "localizedDescription": "Spoty desktop: karaoke on this computer",
           "minOSVersion": "15.0"
         }
       ],

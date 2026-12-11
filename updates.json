@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.apk",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.apk",
         "size": 92783068,
-        "sha256": "772a36828dcd13aa87d305c9f70205101e2fbab5cf58fae4ad3cc136c552c02a",
-        "date": "2026-12-09T08:09:53.651Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "sha256": "03f26fc7b35fcdc4b16b0ef9c1da36875c98371b4a0684b017e9fef0d859c206",
+        "date": "2026-12-11T12:02:13.128Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty desktop: karaoke on this computer"
         ]
       },
       "ios": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/butterfly-175.ipa",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.ipa",
         "size": 9998205,
-        "sha256": "3f8b1d85238ed8373dc273d454f405903671b062dd2aab4ee80914abdb392032",
-        "date": "2026-12-09T08:09:53.893Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "sha256": "af54ba39a264fc50c1124d587735052d2053653210bbcb394e1822b0a6f466f6",
+        "date": "2026-12-11T12:02:13.325Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty desktop: karaoke on this computer"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.apk",
-        "size": 93373048,
-        "sha256": "347ffc60ce6c52c0f1a5e75f7a109971e33441a14cc167791f91fbbea4ba94ca",
-        "date": "2026-12-09T08:09:53.748Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.apk",
+        "size": 93373052,
+        "sha256": "0579857a1d68f9cdc1a11c1dc01cf682983be324c66bcd215fa1f4b84adaf0f5",
+        "date": "2026-12-11T12:02:13.210Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty desktop: karaoke on this computer"
         ]
       },
       "ios": {
-        "build": 175,
-        "version": "1.0.175",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-175/glance-175.ipa",
-        "size": 10173944,
-        "sha256": "ce6050055e0d50a0636242b4c831031de2386729baecc121f54e427d6450d351",
-        "date": "2026-12-09T08:09:53.938Z",
-        "commit": "e693ed41c4f6814bd3300c47d01f81a42e15cbc2",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.ipa",
+        "size": 10173943,
+        "sha256": "ee2f003d7276251b4d015b3c4e94986197b4ca83bb1db3c59c73461b8b1bb631",
+        "date": "2026-12-11T12:02:13.364Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty: karaoke mode with a live vocal slider (like Apple Music Sing)"
+          "Spoty desktop: karaoke on this computer"
         ]
       }
     },
@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 181,
-        "version": "1.0.181",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.apk",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.apk",
         "size": 96224503,
-        "sha256": "145c877961136fded2615c1103b8a7198ae8ae844c9620bbbd69c329b3afc6d7",
-        "date": "2026-12-09T10:53:58.858Z",
-        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
+        "sha256": "868cd87f637ac7d286d621dfb7df1ece1a2746046f358ccc3992422740fa4f54",
+        "date": "2026-12-11T12:02:13.284Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty iOS: fix the crash on open (no Unicode property regex)"
+          "Spoty desktop: karaoke on this computer"
         ]
       },
       "ios": {
-        "build": 181,
-        "version": "1.0.181",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-181/spoty-181.ipa",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.ipa",
         "size": 10122264,
-        "sha256": "8e5f931b99005bbef7434a03684fb1408fe4e3f5650fdd1fbb535299aeb7fff0",
-        "date": "2026-12-09T10:53:58.910Z",
-        "commit": "6117d0b282b3439b4dec0b756d54f37e79471107",
+        "sha256": "12af7f5209505d90f3d09516d6d3c5fc6bfdde7802e7f4dfe7076e65ee00cd78",
+        "date": "2026-12-11T12:02:13.403Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty iOS: fix the crash on open (no Unicode property regex)"
+          "Spoty desktop: karaoke on this computer"
         ]
       },
       "mac": {
-        "build": 182,
-        "version": "1.0.182",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-182/spoty-182.dmg",
-        "size": 20520596,
-        "sha256": "b4034b6d7ea0aa456d9ba2514cf9e9114f09052088b5b6d22ae31660e688002c",
-        "date": "2026-12-09T11:06:35.006Z",
-        "commit": "d1dbad1cbdc208302f6a7864b0b9b546c9d30a14",
+        "build": 183,
+        "version": "1.0.183",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/spoty-183.dmg",
+        "size": 27886647,
+        "sha256": "051a5f174ad136db319b9fba28ca72b46edf9b3fdd1722250552e88cecf9f5f5",
+        "date": "2026-12-11T12:02:13.449Z",
+        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
         "notes": [
-          "Spoty karaoke: faster, prepared ahead, and steadier"
+          "Spoty desktop: karaoke on this computer"
         ]
       }
     }
