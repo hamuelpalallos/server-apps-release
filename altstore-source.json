@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.183",
-          "buildVersion": "183",
-          "date": "2026-12-11T12:02:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.ipa",
-          "size": 10173943,
-          "localizedDescription": "Spoty desktop: karaoke on this computer",
+          "version": "1.0.190",
+          "buildVersion": "190",
+          "date": "2026-12-11T12:33:56Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.ipa",
+          "size": 10173981,
+          "localizedDescription": "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar",
           "minOSVersion": "15.0"
         }
       ],

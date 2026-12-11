@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.apk",
-        "size": 93373052,
-        "sha256": "0579857a1d68f9cdc1a11c1dc01cf682983be324c66bcd215fa1f4b84adaf0f5",
-        "date": "2026-12-11T12:02:13.210Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 190,
+        "version": "1.0.190",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.apk",
+        "size": 93373072,
+        "sha256": "7cd217f9e8bca5560d8193f16689a3715d32ac5a6066bce2de6b4fefd3cb06ab",
+        "date": "2026-12-11T12:33:56.898Z",
+        "commit": "7f14d4bc0444558f6baf1aa76a65852758ebc9d5",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar"
         ]
       },
       "ios": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/glance-183.ipa",
-        "size": 10173943,
-        "sha256": "ee2f003d7276251b4d015b3c4e94986197b4ca83bb1db3c59c73461b8b1bb631",
-        "date": "2026-12-11T12:02:13.364Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 190,
+        "version": "1.0.190",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.ipa",
+        "size": 10173981,
+        "sha256": "503c929a929509da23645837487d00db8a4c5bfa919c2adc38312d2b3ecf2df7",
+        "date": "2026-12-11T12:33:56.942Z",
+        "commit": "7f14d4bc0444558f6baf1aa76a65852758ebc9d5",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar"
         ]
       }
     },
