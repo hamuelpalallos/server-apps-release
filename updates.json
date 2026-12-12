@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.apk",
-        "size": 92783068,
-        "sha256": "03f26fc7b35fcdc4b16b0ef9c1da36875c98371b4a0684b017e9fef0d859c206",
-        "date": "2026-12-11T12:02:13.128Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.apk",
+        "size": 92782204,
+        "sha256": "524812273315610c493263cfd75b7f55368b885a7d16a48b27d853e6b10c8389",
+        "date": "2026-12-12T04:45:04.130Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Phone apps: icons keep their place, size and tap in release builds"
         ]
       },
       "ios": {
-        "build": 183,
-        "version": "1.0.183",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.ipa",
-        "size": 9998205,
-        "sha256": "af54ba39a264fc50c1124d587735052d2053653210bbcb394e1822b0a6f466f6",
-        "date": "2026-12-11T12:02:13.325Z",
-        "commit": "48332ed21bbf79fe5d9a88e600ba9a2728511d67",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.ipa",
+        "size": 9997358,
+        "sha256": "56e882e6991153925f9b08c328cf73fa10f7994b1c9ebb74daaacfa496d4b530",
+        "date": "2026-12-12T04:45:04.326Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Spoty desktop: karaoke on this computer"
+          "Phone apps: icons keep their place, size and tap in release builds"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 190,
-        "version": "1.0.190",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.apk",
-        "size": 93373072,
-        "sha256": "7cd217f9e8bca5560d8193f16689a3715d32ac5a6066bce2de6b4fefd3cb06ab",
-        "date": "2026-12-11T12:33:56.898Z",
-        "commit": "7f14d4bc0444558f6baf1aa76a65852758ebc9d5",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.apk",
+        "size": 93371320,
+        "sha256": "3da5ca0c2388e79ce3f9f883a98abede1c0527d59d9ab7afb4db8fe6db96a15a",
+        "date": "2026-12-12T04:45:04.210Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar"
+          "Phone apps: icons keep their place, size and tap in release builds"
         ]
       },
       "ios": {
-        "build": 190,
-        "version": "1.0.190",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.ipa",
-        "size": 10173981,
-        "sha256": "503c929a929509da23645837487d00db8a4c5bfa919c2adc38312d2b3ecf2df7",
-        "date": "2026-12-11T12:33:56.942Z",
-        "commit": "7f14d4bc0444558f6baf1aa76a65852758ebc9d5",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.ipa",
+        "size": 10172301,
+        "sha256": "4d44a18c0b3eb15d268f626674bc2d8d955caede684e3b44135b4ea5a3545b02",
+        "date": "2026-12-12T04:45:04.368Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar"
+          "Phone apps: icons keep their place, size and tap in release builds"
         ]
       }
     },
@@ -67,27 +67,49 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 189,
-        "version": "1.0.189",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.apk",
-        "size": 96224531,
-        "sha256": "1756b75ba58bdaa514a2d3854081b7d92ceb9e39f5837e830e1544a4a5f6449e",
-        "date": "2026-12-11T12:11:23.646Z",
-        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/spoty-191.apk",
+        "size": 96225195,
+        "sha256": "a4d6903214da6c8f3969c9c1f84167219616b1baccae611819da4857f33d7d88",
+        "date": "2026-12-12T04:45:04.286Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
+          "spoty-mobile: Home's Your playlists only holds yours; New on the server",
+          "spoty-mobile: Spotify-style quick grid with your latest playlists",
+          "spoty-mobile: Your playlists on Home; log playlist loading in dev",
+          "spoty-mobile: SF Symbol hearts; icons only take taps with an effect",
+          "spoty-mobile: SF Symbols for every icon on iOS",
+          "spoty-mobile: development builds carry the icon fonts",
+          "spoty-mobile: register the icon fonts when iOS hasn't",
+          "spoty-mobile: mirrored playlists page",
+          "spoty-mobile: playlist cards like the web's",
+          "spoty-mobile: fly the cover as a real image view on iOS",
+          "Spoty mobile: development heartbeat and a main-screen-mounted step",
+          "Spoty mobile: development builds print startup steps and Vue errors"
         ]
       },
       "ios": {
-        "build": 189,
-        "version": "1.0.189",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.ipa",
-        "size": 10122286,
-        "sha256": "5a2acae0ce3e6517bd2483fdda2cf1e47d9a7738f9d0a7c56e7713774122c038",
-        "date": "2026-12-11T12:11:23.693Z",
-        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
+        "build": 191,
+        "version": "1.0.191",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/spoty-191.ipa",
+        "size": 10124844,
+        "sha256": "f24a72ca682a88a2300f30fffdfba2812b59c4cac29994111eded410bcc53178",
+        "date": "2026-12-12T04:45:04.408Z",
+        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
         "notes": [
-          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
+          "spoty-mobile: Home's Your playlists only holds yours; New on the server",
+          "spoty-mobile: Spotify-style quick grid with your latest playlists",
+          "spoty-mobile: Your playlists on Home; log playlist loading in dev",
+          "spoty-mobile: SF Symbol hearts; icons only take taps with an effect",
+          "spoty-mobile: SF Symbols for every icon on iOS",
+          "spoty-mobile: development builds carry the icon fonts",
+          "spoty-mobile: register the icon fonts when iOS hasn't",
+          "spoty-mobile: mirrored playlists page",
+          "spoty-mobile: playlist cards like the web's",
+          "spoty-mobile: fly the cover as a real image view on iOS",
+          "Spoty mobile: development heartbeat and a main-screen-mounted step",
+          "Spoty mobile: development builds print startup steps and Vue errors"
         ]
       },
       "mac": {

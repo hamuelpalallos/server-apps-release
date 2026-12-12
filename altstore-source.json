@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.189",
-          "buildVersion": "189",
-          "date": "2026-12-11T12:11:23Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.ipa",
-          "size": 10122286,
-          "localizedDescription": "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers",
+          "version": "1.0.191",
+          "buildVersion": "191",
+          "date": "2026-12-12T04:45:04Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/spoty-191.ipa",
+          "size": 10124844,
+          "localizedDescription": "spoty-mobile: Home's Your playlists only holds yours; New on the server\nspoty-mobile: Spotify-style quick grid with your latest playlists\nspoty-mobile: Your playlists on Home; log playlist loading in dev\nspoty-mobile: SF Symbol hearts; icons only take taps with an effect\nspoty-mobile: SF Symbols for every icon on iOS\nspoty-mobile: development builds carry the icon fonts\nspoty-mobile: register the icon fonts when iOS hasn't\nspoty-mobile: mirrored playlists page\nspoty-mobile: playlist cards like the web's\nspoty-mobile: fly the cover as a real image view on iOS\nSpoty mobile: development heartbeat and a main-screen-mounted step\nSpoty mobile: development builds print startup steps and Vue errors",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.190",
-          "buildVersion": "190",
-          "date": "2026-12-11T12:33:56Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-190/glance-190.ipa",
-          "size": 10173981,
-          "localizedDescription": "Glance mobile: glass header and alerts pill on Live; pill sits just above the system tab bar",
+          "version": "1.0.191",
+          "buildVersion": "191",
+          "date": "2026-12-12T04:45:04Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.ipa",
+          "size": 10172301,
+          "localizedDescription": "Phone apps: icons keep their place, size and tap in release builds",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.183",
-          "buildVersion": "183",
-          "date": "2026-12-11T12:02:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-183/butterfly-183.ipa",
-          "size": 9998205,
-          "localizedDescription": "Spoty desktop: karaoke on this computer",
+          "version": "1.0.191",
+          "buildVersion": "191",
+          "date": "2026-12-12T04:45:04Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.ipa",
+          "size": 9997358,
+          "localizedDescription": "Phone apps: icons keep their place, size and tap in release builds",
           "minOSVersion": "15.0"
         }
       ],
