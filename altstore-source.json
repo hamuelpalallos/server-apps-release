@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.191",
-          "buildVersion": "191",
-          "date": "2026-12-12T04:45:04Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/spoty-191.ipa",
-          "size": 10124844,
-          "localizedDescription": "spoty-mobile: Home's Your playlists only holds yours; New on the server\nspoty-mobile: Spotify-style quick grid with your latest playlists\nspoty-mobile: Your playlists on Home; log playlist loading in dev\nspoty-mobile: SF Symbol hearts; icons only take taps with an effect\nspoty-mobile: SF Symbols for every icon on iOS\nspoty-mobile: development builds carry the icon fonts\nspoty-mobile: register the icon fonts when iOS hasn't\nspoty-mobile: mirrored playlists page\nspoty-mobile: playlist cards like the web's\nspoty-mobile: fly the cover as a real image view on iOS\nSpoty mobile: development heartbeat and a main-screen-mounted step\nSpoty mobile: development builds print startup steps and Vue errors",
+          "version": "1.0.192",
+          "buildVersion": "192",
+          "date": "2026-12-12T05:08:46Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-192/spoty-192.ipa",
+          "size": 10125004,
+          "localizedDescription": "spoty-mobile: a Home row per mirror service",
           "minOSVersion": "15.0"
         }
       ],
