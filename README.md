@@ -5,8 +5,8 @@ on every build; nothing here is edited by hand.
 
 | App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
 | --- | --- | --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.193](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-193/spoty-193.apk) (92 MB) | 1.0.193 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-193/spoty-193.ipa), 10 MB) | [Download for Mac 1.0.189](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.dmg) (27 MB) | not built yet | not built yet |
-| Glance | [Download APK 1.0.191](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.apk) (89 MB) | 1.0.191 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.ipa), 10 MB) | — | — | — |
+| Spoty | [Download APK 1.0.194](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.apk) (92 MB) | 1.0.194 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.ipa), 10 MB) | [Download for Mac 1.0.189](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.dmg) (27 MB) | not built yet | not built yet |
+| Glance | [Download APK 1.0.194](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.apk) (89 MB) | 1.0.194 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.ipa), 10 MB) | — | — | — |
 | Butterfly | [Download APK 1.0.191](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.apk) (88 MB) | 1.0.191 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.ipa), 10 MB) | — | — | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a

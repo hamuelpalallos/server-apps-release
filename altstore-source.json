@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.193",
-          "buildVersion": "193",
-          "date": "2026-12-14T14:19:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-193/spoty-193.ipa",
-          "size": 10132938,
-          "localizedDescription": "Spoty: glass header buttons stay round in taller rows\nSpoty Home: server error centred on screen; glass button size readout (debug)\nspoty-mobile: tab headers right under the status bar, glass header buttons, Search tab opens unfocused (iteration 30)\nSpoty: glass header buttons; Home and For You titles scroll with the content, right under the status bar\nSpoty Search: big title lines up with Library's, right under the status bar\nSpoty: switching to the Search tab no longer focuses the search field\nspoty-mobile: Library title row scrolls with the list, plain white plus, tighter Search header (iteration 29)\nSpoty Library: title and plus on one line, scrolling with the list; no empty bar row\nSpoty Search: focused search bar stays below the Dynamic Island\nSpoty Library: nav bar plus back to plain white\nSpoty Library/Search: pink plus drawn in the image; less space above the large title\nSpoty Library: nav bar plus in the app's pink, as in Apple Music",
+          "version": "1.0.194",
+          "buildVersion": "194",
+          "date": "2026-12-19T16:26:33Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.ipa",
+          "size": 10138085,
+          "localizedDescription": "Spoty: ambient player background from the blurred cover, cross-fading on track change\nSpoty: a restored queue no longer plays downloads from an old app folder path\nspoty-mobile: round glass buttons on Home, new Home layout (iteration 31)\nSpoty: development builds log why a sign-in or connect failed\nSpoty: preview builds start with the Jellyfin server address filled in\nSpoty: Home's glass buttons no longer stretched into ovals near the top of the scroll\nSpoty Home: your own music first (recently played, on repeat, favourites, mixes, playlists), Explore below\nSpoty iOS: a crossfade's outgoing player no longer starts the song fading in\nSpoty iOS: the player follows the song when it moves on to a preloaded one",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.191",
-          "buildVersion": "191",
-          "date": "2026-12-12T04:45:04Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/glance-191.ipa",
-          "size": 10172301,
-          "localizedDescription": "Phone apps: icons keep their place, size and tap in release builds",
+          "version": "1.0.194",
+          "buildVersion": "194",
+          "date": "2026-12-19T16:26:33Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.ipa",
+          "size": 10177053,
+          "localizedDescription": "Glance mobile: liquid glass on round header buttons and the Review all pill\nGlance mobile: Review all button on the Review screen",
           "minOSVersion": "15.0"
         }
       ],
