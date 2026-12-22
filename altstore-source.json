@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.194",
-          "buildVersion": "194",
-          "date": "2026-12-19T16:26:33Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.ipa",
+          "version": "1.0.195",
+          "buildVersion": "195",
+          "date": "2026-12-22T05:38:58Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.ipa",
           "size": 10138085,
-          "localizedDescription": "Spoty: ambient player background from the blurred cover, cross-fading on track change\nSpoty: a restored queue no longer plays downloads from an old app folder path\nspoty-mobile: round glass buttons on Home, new Home layout (iteration 31)\nSpoty: development builds log why a sign-in or connect failed\nSpoty: preview builds start with the Jellyfin server address filled in\nSpoty: Home's glass buttons no longer stretched into ovals near the top of the scroll\nSpoty Home: your own music first (recently played, on repeat, favourites, mixes, playlists), Explore below\nSpoty iOS: a crossfade's outgoing player no longer starts the song fading in\nSpoty iOS: the player follows the song when it moves on to a preloaded one",
+          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.194",
-          "buildVersion": "194",
-          "date": "2026-12-19T16:26:33Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.ipa",
-          "size": 10177053,
-          "localizedDescription": "Glance mobile: liquid glass on round header buttons and the Review all pill\nGlance mobile: Review all button on the Review screen",
+          "version": "1.0.195",
+          "buildVersion": "195",
+          "date": "2026-12-22T05:38:58Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.ipa",
+          "size": 10177054,
+          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.191",
-          "buildVersion": "191",
-          "date": "2026-12-12T04:45:04Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.ipa",
-          "size": 9997358,
-          "localizedDescription": "Phone apps: icons keep their place, size and tap in release builds",
+          "version": "1.0.195",
+          "buildVersion": "195",
+          "date": "2026-12-22T05:38:58Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.ipa",
+          "size": 10001416,
+          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
           "minOSVersion": "15.0"
         }
       ],

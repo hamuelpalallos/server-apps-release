@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 191,
-        "version": "1.0.191",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.apk",
-        "size": 92782204,
-        "sha256": "524812273315610c493263cfd75b7f55368b885a7d16a48b27d853e6b10c8389",
-        "date": "2026-12-12T04:45:04.130Z",
-        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.apk",
+        "size": 92782208,
+        "sha256": "c5712086690f987c2d604d0f3bbeac512a4d434e1375ead004e0386429d9bb08",
+        "date": "2026-12-22T05:38:58.711Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Phone apps: icons keep their place, size and tap in release builds"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       },
       "ios": {
-        "build": 191,
-        "version": "1.0.191",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-191/butterfly-191.ipa",
-        "size": 9997358,
-        "sha256": "56e882e6991153925f9b08c328cf73fa10f7994b1c9ebb74daaacfa496d4b530",
-        "date": "2026-12-12T04:45:04.326Z",
-        "commit": "5a85ac081d9c3e81b473ad587301f7e76f6168bb",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.ipa",
+        "size": 10001416,
+        "sha256": "7723b6719996f70db0fdeac9ac13001b31df3648a46edb06e5ae0b9a394f9370",
+        "date": "2026-12-22T05:38:58.913Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Phone apps: icons keep their place, size and tap in release builds"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       }
     },
@@ -37,29 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 194,
-        "version": "1.0.194",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.apk",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.apk",
         "size": 93371488,
-        "sha256": "061f26c8cee8e0e8730feaed22627b25b0bee69c99550f5ada810e1c6ce16ee7",
-        "date": "2026-12-19T16:26:33.073Z",
-        "commit": "24959100d02c5bca14f266dafa19b993df2e93ef",
+        "sha256": "37c5318230147ff83cf56c3e990990fa1e8fc910e18bce948da1e608f9abebad",
+        "date": "2026-12-22T05:38:58.791Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Glance mobile: liquid glass on round header buttons and the Review all pill",
-          "Glance mobile: Review all button on the Review screen"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       },
       "ios": {
-        "build": 194,
-        "version": "1.0.194",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/glance-194.ipa",
-        "size": 10177053,
-        "sha256": "61c14aaf1ea0ae2ae67d5f4fdd4d0aa163010c980892d6fcf33b395285361a31",
-        "date": "2026-12-19T16:26:33.205Z",
-        "commit": "24959100d02c5bca14f266dafa19b993df2e93ef",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.ipa",
+        "size": 10177054,
+        "sha256": "48757c71fe4cc16a9fafd9a0f6058ec2322f36a90641a938af4abdaacc5746f0",
+        "date": "2026-12-22T05:38:58.955Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Glance mobile: liquid glass on round header buttons and the Review all pill",
-          "Glance mobile: Review all button on the Review screen"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       }
     },
@@ -69,60 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 194,
-        "version": "1.0.194",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.apk",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.apk",
         "size": 96231499,
-        "sha256": "130fa8f5d2cd238d45d6890b1e4778a4c2171fe646f63d17ee04a877a0260c5f",
-        "date": "2026-12-19T16:26:33.158Z",
-        "commit": "24959100d02c5bca14f266dafa19b993df2e93ef",
+        "sha256": "5e6ae2c20e96f7b33011809d291c4b74e44487d29c5aad6bed5eaff81a6d0f2b",
+        "date": "2026-12-22T05:38:58.869Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Spoty: ambient player background from the blurred cover, cross-fading on track change",
-          "Spoty: a restored queue no longer plays downloads from an old app folder path",
-          "spoty-mobile: round glass buttons on Home, new Home layout (iteration 31)",
-          "Spoty: development builds log why a sign-in or connect failed",
-          "Spoty: preview builds start with the Jellyfin server address filled in",
-          "Spoty: Home's glass buttons no longer stretched into ovals near the top of the scroll",
-          "Spoty Home: your own music first (recently played, on repeat, favourites, mixes, playlists), Explore below",
-          "Spoty iOS: a crossfade's outgoing player no longer starts the song fading in",
-          "Spoty iOS: the player follows the song when it moves on to a preloaded one"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       },
       "ios": {
-        "build": 194,
-        "version": "1.0.194",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-194/spoty-194.ipa",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.ipa",
         "size": 10138085,
-        "sha256": "c344a530a57c0a9c28bbb68770702d1366fc56192a3e0f9a4c36f99431aec95d",
-        "date": "2026-12-19T16:26:33.252Z",
-        "commit": "24959100d02c5bca14f266dafa19b993df2e93ef",
+        "sha256": "5f5bc0d3c699169695b3d7a0b009bdfdc557801569288387d003e2d407d1190a",
+        "date": "2026-12-22T05:38:58.996Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Spoty: ambient player background from the blurred cover, cross-fading on track change",
-          "Spoty: a restored queue no longer plays downloads from an old app folder path",
-          "spoty-mobile: round glass buttons on Home, new Home layout (iteration 31)",
-          "Spoty: development builds log why a sign-in or connect failed",
-          "Spoty: preview builds start with the Jellyfin server address filled in",
-          "Spoty: Home's glass buttons no longer stretched into ovals near the top of the scroll",
-          "Spoty Home: your own music first (recently played, on repeat, favourites, mixes, playlists), Explore below",
-          "Spoty iOS: a crossfade's outgoing player no longer starts the song fading in",
-          "Spoty iOS: the player follows the song when it moves on to a preloaded one"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       },
       "mac": {
-        "build": 189,
-        "version": "1.0.189",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-189/spoty-189.dmg",
-        "size": 27869072,
-        "sha256": "af5c8cee26db17a810ae90782f6d1669c7dbb3b6d216d126d8697301d932e233",
-        "date": "2026-12-11T12:11:23.739Z",
-        "commit": "0688c409e2cab497f31b7dd1a3104f5b519e4b92",
+        "build": 195,
+        "version": "1.0.195",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.dmg",
+        "size": 27872363,
+        "sha256": "a22272ca1d33eeae4d88e64a2140388288f78b383545c47ea1e9c10bfb06ac29",
+        "date": "2026-12-22T05:38:59.044Z",
+        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
         "notes": [
-          "Lyrics: tidy the Sing and Mic controls on phone and desktop",
-          "Spoty web: playing bars that follow the music",
-          "Spoty web on phones: tap a song to play it, play buttons shown, a Now Playing view",
-          "Spoty web: a song you like goes to the top of Liked Songs",
-          "Spoty web: lyrics on phones",
-          "Karaoke in Safari and the Mac app: a 4-channel MP4 for browsers"
+          "Haven: Home Assistant dashboard with Frigate built in"
         ]
       }
     }
