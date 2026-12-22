@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.195",
-          "buildVersion": "195",
-          "date": "2026-12-22T05:38:58Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.ipa",
+          "version": "1.0.196",
+          "buildVersion": "196",
+          "date": "2026-12-22T05:53:16Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.ipa",
           "size": 10138085,
-          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
+          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.195",
-          "buildVersion": "195",
-          "date": "2026-12-22T05:38:58Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.ipa",
-          "size": 10177054,
-          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
+          "version": "1.0.196",
+          "buildVersion": "196",
+          "date": "2026-12-22T05:53:16Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.ipa",
+          "size": 10177053,
+          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.195",
-          "buildVersion": "195",
-          "date": "2026-12-22T05:38:58Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.ipa",
+          "version": "1.0.196",
+          "buildVersion": "196",
+          "date": "2026-12-22T05:53:16Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.ipa",
           "size": 10001416,
-          "localizedDescription": "Haven: Home Assistant dashboard with Frigate built in",
+          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
           "minOSVersion": "15.0"
         }
       ],

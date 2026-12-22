@@ -5,9 +5,9 @@ on every build; nothing here is edited by hand.
 
 | App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
 | --- | --- | --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.195](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.apk) (92 MB) | 1.0.195 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.ipa), 10 MB) | [Download for Mac 1.0.195](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.dmg) (27 MB) | not built yet | not built yet |
-| Glance | [Download APK 1.0.195](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.apk) (89 MB) | 1.0.195 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.ipa), 10 MB) | — | — | — |
-| Butterfly | [Download APK 1.0.195](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.apk) (88 MB) | 1.0.195 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.ipa), 10 MB) | — | — | — |
+| Spoty | [Download APK 1.0.196](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.apk) (92 MB) | 1.0.196 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.ipa), 10 MB) | [Download for Mac 1.0.196](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.dmg) (27 MB) | not built yet | not built yet |
+| Glance | [Download APK 1.0.196](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.apk) (89 MB) | 1.0.196 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.ipa), 10 MB) | — | — | — |
+| Butterfly | [Download APK 1.0.196](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.apk) (88 MB) | 1.0.196 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.ipa), 10 MB) | — | — | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a
   new build is out; Settings → Check for updates checks right away).

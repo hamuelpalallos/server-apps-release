@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.apk",
-        "size": 92782208,
-        "sha256": "c5712086690f987c2d604d0f3bbeac512a4d434e1375ead004e0386429d9bb08",
-        "date": "2026-12-22T05:38:58.711Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.apk",
+        "size": 92782204,
+        "sha256": "ff0cb99045af037bd26b442106a714658f412c0c14214e45cb6bebc4ec122fdc",
+        "date": "2026-12-22T05:53:16.057Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       },
       "ios": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/butterfly-195.ipa",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.ipa",
         "size": 10001416,
-        "sha256": "7723b6719996f70db0fdeac9ac13001b31df3648a46edb06e5ae0b9a394f9370",
-        "date": "2026-12-22T05:38:58.913Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "sha256": "4e9abff5a05f0a23d304468ca7590afdfc85c2a0c046f63e881e75f062719376",
+        "date": "2026-12-22T05:53:16.247Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.apk",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.apk",
         "size": 93371488,
-        "sha256": "37c5318230147ff83cf56c3e990990fa1e8fc910e18bce948da1e608f9abebad",
-        "date": "2026-12-22T05:38:58.791Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "sha256": "3520514e86f0974705e0df0eacffeb65fed2a05cc065b72f7ff4d653104741ef",
+        "date": "2026-12-22T05:53:16.131Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       },
       "ios": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/glance-195.ipa",
-        "size": 10177054,
-        "sha256": "48757c71fe4cc16a9fafd9a0f6058ec2322f36a90641a938af4abdaacc5746f0",
-        "date": "2026-12-22T05:38:58.955Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.ipa",
+        "size": 10177053,
+        "sha256": "59d7c97e10c14f225a9a6e7348ad1e974da64e7895a9bfbe3a71ae4e3e072a4c",
+        "date": "2026-12-22T05:53:16.289Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       }
     },
@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.apk",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.apk",
         "size": 96231499,
-        "sha256": "5e6ae2c20e96f7b33011809d291c4b74e44487d29c5aad6bed5eaff81a6d0f2b",
-        "date": "2026-12-22T05:38:58.869Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "sha256": "79371cea76c57d9df9a9fce30fed463301ee440e4932c7e6dbb60c2027090a06",
+        "date": "2026-12-22T05:53:16.205Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       },
       "ios": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.ipa",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.ipa",
         "size": 10138085,
-        "sha256": "5f5bc0d3c699169695b3d7a0b009bdfdc557801569288387d003e2d407d1190a",
-        "date": "2026-12-22T05:38:58.996Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "sha256": "bd51bc577cf0352d952d901e3935cf15a23b4ae10939e561612b218f2811a7ff",
+        "date": "2026-12-22T05:53:16.331Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       },
       "mac": {
-        "build": 195,
-        "version": "1.0.195",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-195/spoty-195.dmg",
-        "size": 27872363,
-        "sha256": "a22272ca1d33eeae4d88e64a2140388288f78b383545c47ea1e9c10bfb06ac29",
-        "date": "2026-12-22T05:38:59.044Z",
-        "commit": "1fd0d384bf120d5f7dd01815f215fc698ae7a13b",
+        "build": 196,
+        "version": "1.0.196",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.dmg",
+        "size": 27872970,
+        "sha256": "0d0c2424798546e6a96baa369da7d6900d52d28b5cf5aa11b49695b5b075331b",
+        "date": "2026-12-22T05:53:16.379Z",
+        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
         "notes": [
-          "Haven: Home Assistant dashboard with Frigate built in"
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
         ]
       }
     }
