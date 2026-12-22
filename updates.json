@@ -7,27 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.apk",
-        "size": 92782204,
-        "sha256": "ff0cb99045af037bd26b442106a714658f412c0c14214e45cb6bebc4ec122fdc",
-        "date": "2026-12-22T05:53:16.057Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.apk",
+        "size": 92782208,
+        "sha256": "462b8662b911fd9d1bf3263affb912d4e81af5b5e5c7dcb09abb1668479fec75",
+        "date": "2026-12-22T06:13:09.565Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       },
       "ios": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.ipa",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa",
         "size": 10001416,
-        "sha256": "4e9abff5a05f0a23d304468ca7590afdfc85c2a0c046f63e881e75f062719376",
-        "date": "2026-12-22T05:53:16.247Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "sha256": "e3ab282a573b300873e359062af1103cbacec50077a186917f3b6a9beaa784ae",
+        "date": "2026-12-22T06:13:09.791Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       }
     },
@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.apk",
-        "size": 93371488,
-        "sha256": "3520514e86f0974705e0df0eacffeb65fed2a05cc065b72f7ff4d653104741ef",
-        "date": "2026-12-22T05:53:16.131Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/glance-197.apk",
+        "size": 93371492,
+        "sha256": "791ec91c792bfa2a0e0ad91e6dccde76c0fcd1f02372c915fbdb9b409ac6e0b8",
+        "date": "2026-12-22T06:13:09.641Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       },
       "ios": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.ipa",
-        "size": 10177053,
-        "sha256": "59d7c97e10c14f225a9a6e7348ad1e974da64e7895a9bfbe3a71ae4e3e072a4c",
-        "date": "2026-12-22T05:53:16.289Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/glance-197.ipa",
+        "size": 10177054,
+        "sha256": "1daac0e5ce4ec3deb2440f867cfb604fa3ac8587197635858cdc5494b73309ad",
+        "date": "2026-12-22T06:13:09.842Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       }
     },
@@ -67,39 +67,39 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.apk",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.apk",
         "size": 96231499,
-        "sha256": "79371cea76c57d9df9a9fce30fed463301ee440e4932c7e6dbb60c2027090a06",
-        "date": "2026-12-22T05:53:16.205Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "sha256": "a7bdb9057e2d435e7619a505880cfd333423ce5d063fc7c7a52eaf43c22633f3",
+        "date": "2026-12-22T06:13:09.719Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       },
       "ios": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.ipa",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.ipa",
         "size": 10138085,
-        "sha256": "bd51bc577cf0352d952d901e3935cf15a23b4ae10939e561612b218f2811a7ff",
-        "date": "2026-12-22T05:53:16.331Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "sha256": "d7118e34ef116f084058061f77f3b38e3400aa80951b0c946a9047f053568b52",
+        "date": "2026-12-22T06:13:09.883Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       },
       "mac": {
-        "build": 196,
-        "version": "1.0.196",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.dmg",
-        "size": 27872970,
-        "sha256": "0d0c2424798546e6a96baa369da7d6900d52d28b5cf5aa11b49695b5b075331b",
-        "date": "2026-12-22T05:53:16.379Z",
-        "commit": "78fb14d4170fce52ac972ca563dcbc3bf98f8de8",
+        "build": 197,
+        "version": "1.0.197",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.dmg",
+        "size": 27869068,
+        "sha256": "cfe566e93a63e6a950becd7ac116668ccce80101760b65d6ae9f2a7bf42d4da2",
+        "date": "2026-12-22T06:13:09.931Z",
+        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
         "notes": [
-          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty"
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
         ]
       }
     }

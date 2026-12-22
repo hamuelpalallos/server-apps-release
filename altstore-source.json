@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.196",
-          "buildVersion": "196",
-          "date": "2026-12-22T05:53:16Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/spoty-196.ipa",
+          "version": "1.0.197",
+          "buildVersion": "197",
+          "date": "2026-12-22T06:13:09Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.ipa",
           "size": 10138085,
-          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "localizedDescription": "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.196",
-          "buildVersion": "196",
-          "date": "2026-12-22T05:53:16Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/glance-196.ipa",
-          "size": 10177053,
-          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "version": "1.0.197",
+          "buildVersion": "197",
+          "date": "2026-12-22T06:13:09Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/glance-197.ipa",
+          "size": 10177054,
+          "localizedDescription": "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.196",
-          "buildVersion": "196",
-          "date": "2026-12-22T05:53:16Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-196/butterfly-196.ipa",
+          "version": "1.0.197",
+          "buildVersion": "197",
+          "date": "2026-12-22T06:13:09Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa",
           "size": 10001416,
-          "localizedDescription": "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "localizedDescription": "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
           "minOSVersion": "15.0"
         }
       ],
