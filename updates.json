@@ -67,39 +67,44 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.apk",
-        "size": 96231499,
-        "sha256": "a7bdb9057e2d435e7619a505880cfd333423ce5d063fc7c7a52eaf43c22633f3",
-        "date": "2026-12-22T06:13:09.719Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 198,
+        "version": "1.0.198",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.apk",
+        "size": 96231527,
+        "sha256": "cfc1ddd2f46ef38469384d3a4bb8fc6ec83230ce42b522bf86722818610f84a2",
+        "date": "2026-12-23T11:59:48.357Z",
+        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Spoty iOS: the progress bar ends when the song does",
+          "Spoty iOS: no longer moves to the next song by itself",
+          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
         ]
       },
       "ios": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.ipa",
-        "size": 10138085,
-        "sha256": "d7118e34ef116f084058061f77f3b38e3400aa80951b0c946a9047f053568b52",
-        "date": "2026-12-22T06:13:09.883Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 198,
+        "version": "1.0.198",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.ipa",
+        "size": 10138177,
+        "sha256": "ac8675f97bc1bb82e9bc618696e5356294cd0568c213397b7041b053e16b0467",
+        "date": "2026-12-23T11:59:48.410Z",
+        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Spoty iOS: the progress bar ends when the song does",
+          "Spoty iOS: no longer moves to the next song by itself",
+          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
         ]
       },
       "mac": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.dmg",
-        "size": 27869068,
-        "sha256": "cfe566e93a63e6a950becd7ac116668ccce80101760b65d6ae9f2a7bf42d4da2",
-        "date": "2026-12-22T06:13:09.931Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 198,
+        "version": "1.0.198",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.dmg",
+        "size": 27894648,
+        "sha256": "cb52d4217a1d69c8e9ee93dea881d91e78cb9efad17d7338d42db216892cd701",
+        "date": "2026-12-23T11:59:48.463Z",
+        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Spoty iOS: no longer moves to the next song by itself",
+          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
         ]
       }
     }

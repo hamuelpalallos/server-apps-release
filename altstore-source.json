@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.197",
-          "buildVersion": "197",
-          "date": "2026-12-22T06:13:09Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/spoty-197.ipa",
-          "size": 10138085,
-          "localizedDescription": "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
+          "version": "1.0.198",
+          "buildVersion": "198",
+          "date": "2026-12-23T11:59:48Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.ipa",
+          "size": 10138177,
+          "localizedDescription": "Spoty iOS: the progress bar ends when the song does\nSpoty iOS: no longer moves to the next song by itself\nSpoty iOS: no more jumps back while a song plays, and the player follows what you hear",
           "minOSVersion": "15.0"
         }
       ],
