@@ -67,40 +67,45 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 199,
-        "version": "1.0.199",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.apk",
-        "size": 96231567,
-        "sha256": "2fb3069f058f0ef10f69b8baa2d9367cf361892bf2c81966668e24e0953c3fb8",
-        "date": "2026-12-24T15:13:11.443Z",
-        "commit": "525bb95adaffd070ad40c8668ddaf25e76447a7e",
+        "build": 200,
+        "version": "1.0.200",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.apk",
+        "size": 96239227,
+        "sha256": "3943694da3aa914cebf89b1dc4faebd43b720621c2cce8ea20e5cd3ffacf760d",
+        "date": "2026-12-24T16:35:53.485Z",
+        "commit": "584d864a1b346b936a641654da09210b24635729",
         "notes": [
-          "Spoty iOS: the playing page's background fills the whole screen"
+          "Spoty phone: your devices, remote control and moving playback (Connect); README",
+          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
+          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
         ]
       },
       "ios": {
-        "build": 199,
-        "version": "1.0.199",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.ipa",
-        "size": 10138245,
-        "sha256": "d8cc6dcda39f588f3332563ae7b6b91ae00abef669fca7d2670bc0bd42d6e07d",
-        "date": "2026-12-24T15:13:11.496Z",
-        "commit": "525bb95adaffd070ad40c8668ddaf25e76447a7e",
+        "build": 200,
+        "version": "1.0.200",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa",
+        "size": 10145831,
+        "sha256": "b2149849b5be6fce9f4ff384829acbfdffe293a642221ce541360bd583b1f760",
+        "date": "2026-12-24T16:35:53.532Z",
+        "commit": "584d864a1b346b936a641654da09210b24635729",
         "notes": [
-          "Spoty iOS: the playing page's background fills the whole screen"
+          "Spoty phone: your devices, remote control and moving playback (Connect); README",
+          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
+          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
         ]
       },
       "mac": {
-        "build": 198,
-        "version": "1.0.198",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.dmg",
-        "size": 27894648,
-        "sha256": "cb52d4217a1d69c8e9ee93dea881d91e78cb9efad17d7338d42db216892cd701",
-        "date": "2026-12-23T11:59:48.463Z",
-        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
+        "build": 200,
+        "version": "1.0.200",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.dmg",
+        "size": 27902891,
+        "sha256": "d0222c2ae0895ffac366d2dcecd612032d1af317e13f9b9284ab5ff083fa107d",
+        "date": "2026-12-24T16:35:53.581Z",
+        "commit": "584d864a1b346b936a641654da09210b24635729",
         "notes": [
-          "Spoty iOS: no longer moves to the next song by itself",
-          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
+          "Spoty phone: your devices, remote control and moving playback (Connect); README",
+          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
+          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
         ]
       }
     }

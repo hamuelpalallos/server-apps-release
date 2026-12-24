@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.199",
-          "buildVersion": "199",
-          "date": "2026-12-24T15:13:11Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.ipa",
-          "size": 10138245,
-          "localizedDescription": "Spoty iOS: the playing page's background fills the whole screen",
+          "version": "1.0.200",
+          "buildVersion": "200",
+          "date": "2026-12-24T16:35:53Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa",
+          "size": 10145831,
+          "localizedDescription": "Spoty phone: your devices, remote control and moving playback (Connect); README\nSpoty web and Mac: devices menu, remote control and moving playback (Connect)\nSpoty Connect: one shared player for an account's devices (engine, companion hub, tests)",
           "minOSVersion": "15.0"
         }
       ],
