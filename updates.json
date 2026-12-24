@@ -67,31 +67,27 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 198,
-        "version": "1.0.198",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.apk",
-        "size": 96231527,
-        "sha256": "cfc1ddd2f46ef38469384d3a4bb8fc6ec83230ce42b522bf86722818610f84a2",
-        "date": "2026-12-23T11:59:48.357Z",
-        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
+        "build": 199,
+        "version": "1.0.199",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.apk",
+        "size": 96231567,
+        "sha256": "2fb3069f058f0ef10f69b8baa2d9367cf361892bf2c81966668e24e0953c3fb8",
+        "date": "2026-12-24T15:13:11.443Z",
+        "commit": "525bb95adaffd070ad40c8668ddaf25e76447a7e",
         "notes": [
-          "Spoty iOS: the progress bar ends when the song does",
-          "Spoty iOS: no longer moves to the next song by itself",
-          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
+          "Spoty iOS: the playing page's background fills the whole screen"
         ]
       },
       "ios": {
-        "build": 198,
-        "version": "1.0.198",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.ipa",
-        "size": 10138177,
-        "sha256": "ac8675f97bc1bb82e9bc618696e5356294cd0568c213397b7041b053e16b0467",
-        "date": "2026-12-23T11:59:48.410Z",
-        "commit": "f93d1788c1aca8c42f1b5ccf4bee3761e36fa0e3",
+        "build": 199,
+        "version": "1.0.199",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.ipa",
+        "size": 10138245,
+        "sha256": "d8cc6dcda39f588f3332563ae7b6b91ae00abef669fca7d2670bc0bd42d6e07d",
+        "date": "2026-12-24T15:13:11.496Z",
+        "commit": "525bb95adaffd070ad40c8668ddaf25e76447a7e",
         "notes": [
-          "Spoty iOS: the progress bar ends when the song does",
-          "Spoty iOS: no longer moves to the next song by itself",
-          "Spoty iOS: no more jumps back while a song plays, and the player follows what you hear"
+          "Spoty iOS: the playing page's background fills the whole screen"
         ]
       },
       "mac": {

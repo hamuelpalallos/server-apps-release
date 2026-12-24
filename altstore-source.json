@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.198",
-          "buildVersion": "198",
-          "date": "2026-12-23T11:59:48Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-198/spoty-198.ipa",
-          "size": 10138177,
-          "localizedDescription": "Spoty iOS: the progress bar ends when the song does\nSpoty iOS: no longer moves to the next song by itself\nSpoty iOS: no more jumps back while a song plays, and the player follows what you hear",
+          "version": "1.0.199",
+          "buildVersion": "199",
+          "date": "2026-12-24T15:13:11Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-199/spoty-199.ipa",
+          "size": 10138245,
+          "localizedDescription": "Spoty iOS: the playing page's background fills the whole screen",
           "minOSVersion": "15.0"
         }
       ],
