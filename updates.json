@@ -37,33 +37,29 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 202,
-        "version": "1.0.202",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-202/glance-202.apk",
-        "size": 93377128,
-        "sha256": "380957cd27c89335609542f52613ce232ab71aa4f1b4536722d36ba7285532e6",
-        "date": "2026-12-29T10:42:27.697Z",
-        "commit": "4a56747534b171e9fb99b7c5de1636ee6d935038",
+        "build": 203,
+        "version": "1.0.203",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.apk",
+        "size": 94627651,
+        "sha256": "158403e54fe0e8f4847e157ee735b9700c682e7f759dc3ec91117edc05568e83",
+        "date": "2026-12-29T11:27:03.722Z",
+        "commit": "6b56b2f2c8e897c9d6522cc9cef6b59a7e1b2ed2",
         "notes": [
-          "Glance: find a full-screen page's window through NativeScript",
-          "Glance: fix the theme import in App.vue",
-          "Glance: a light theme, chosen in Settings (System, Light, Dark)",
-          "Glance: tab bar clears the gesture area, and its highlight sits on the tab"
+          "Glance: its own notifications on Android, tap to open on iPhone",
+          "Glance: smoother screens, camera taps on Android, easier playback"
         ]
       },
       "ios": {
-        "build": 202,
-        "version": "1.0.202",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-202/glance-202.ipa",
-        "size": 10182473,
-        "sha256": "831a457ab591045c1428fe7039432fe139fa13f9f166cb86d6fc591bdb357c51",
-        "date": "2026-12-29T10:42:27.764Z",
-        "commit": "4a56747534b171e9fb99b7c5de1636ee6d935038",
+        "build": 203,
+        "version": "1.0.203",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.ipa",
+        "size": 10187798,
+        "sha256": "168bf36bd450a62d03938a370f1a29c28e8bb5cb0506823bac448fabbc4defde",
+        "date": "2026-12-29T11:27:03.784Z",
+        "commit": "6b56b2f2c8e897c9d6522cc9cef6b59a7e1b2ed2",
         "notes": [
-          "Glance: find a full-screen page's window through NativeScript",
-          "Glance: fix the theme import in App.vue",
-          "Glance: a light theme, chosen in Settings (System, Light, Dark)",
-          "Glance: tab bar clears the gesture area, and its highlight sits on the tab"
+          "Glance: its own notifications on Android, tap to open on iPhone",
+          "Glance: smoother screens, camera taps on Android, easier playback"
         ]
       }
     },
