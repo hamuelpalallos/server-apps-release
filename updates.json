@@ -37,27 +37,27 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/glance-197.apk",
-        "size": 93371492,
-        "sha256": "791ec91c792bfa2a0e0ad91e6dccde76c0fcd1f02372c915fbdb9b409ac6e0b8",
-        "date": "2026-12-22T06:13:09.641Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 201,
+        "version": "1.0.201",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-201/glance-201.apk",
+        "size": 93372920,
+        "sha256": "db45d28bc53d7f5cc8de1ffb85e7b034c8354f3364242066d00af1cd0da9c67e",
+        "date": "2026-12-29T09:44:51.988Z",
+        "commit": "06598d2937765177c15c603ed4a3b1ab1f6a21ba",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Glance: fit tablets, upright and sideways, and follow a turn"
         ]
       },
       "ios": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/glance-197.ipa",
-        "size": 10177054,
-        "sha256": "1daac0e5ce4ec3deb2440f867cfb604fa3ac8587197635858cdc5494b73309ad",
-        "date": "2026-12-22T06:13:09.842Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 201,
+        "version": "1.0.201",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-201/glance-201.ipa",
+        "size": 10178378,
+        "sha256": "656510e19944158b1c4c8b4fb024a1bfd84296a5a7a92acf2e6524936e5a86e8",
+        "date": "2026-12-29T09:44:52.052Z",
+        "commit": "06598d2937765177c15c603ed4a3b1ab1f6a21ba",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Glance: fit tablets, upright and sideways, and follow a turn"
         ]
       }
     },
