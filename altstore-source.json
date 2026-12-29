@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.205",
-          "buildVersion": "205",
-          "date": "2026-12-29T13:40:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-205/glance-205.ipa",
+          "version": "1.0.206",
+          "buildVersion": "206",
+          "date": "2026-12-29T14:42:40Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-206/glance-206.ipa",
           "size": 10189482,
-          "localizedDescription": "Glance: hand iOS a plain date for the server's time zone\nGlance: pop-up text follows a switch of theme; no stuck \"Reconnecting…\" after moving to another address\nGlance: keep the server clock in the app\nGlance: go by the server's time, so a wrong device clock can't break playback\nGlance Android: \"Verify TLS certificate\" off works; pop-up Save button readable on iPhone\nGlance: Equal layout, every camera at the same size\nGlance: movement wave on the playback timeline, as on Frigate's\nGlance: the review check button is Liquid Glass on iOS 26 and later",
+          "localizedDescription": "Glance: the camera grid plays live again",
           "minOSVersion": "15.0"
         }
       ],
