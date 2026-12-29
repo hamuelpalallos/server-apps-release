@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.201",
-          "buildVersion": "201",
-          "date": "2026-12-29T09:44:52Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-201/glance-201.ipa",
-          "size": 10178378,
-          "localizedDescription": "Glance: fit tablets, upright and sideways, and follow a turn",
+          "version": "1.0.202",
+          "buildVersion": "202",
+          "date": "2026-12-29T10:42:27Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-202/glance-202.ipa",
+          "size": 10182473,
+          "localizedDescription": "Glance: find a full-screen page's window through NativeScript\nGlance: fix the theme import in App.vue\nGlance: a light theme, chosen in Settings (System, Light, Dark)\nGlance: tab bar clears the gesture area, and its highlight sits on the tab",
           "minOSVersion": "15.0"
         }
       ],

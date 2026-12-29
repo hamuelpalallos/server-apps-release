@@ -6,7 +6,7 @@ on every build; nothing here is edited by hand.
 | App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
 | --- | --- | --- | --- | --- | --- |
 | Spoty | [Download APK 1.0.200](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.apk) (92 MB) | 1.0.200 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa), 10 MB) | [Download for Mac 1.0.200](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.dmg) (27 MB) | not built yet | not built yet |
-| Glance | [Download APK 1.0.201](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-201/glance-201.apk) (89 MB) | 1.0.201 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-201/glance-201.ipa), 10 MB) | — | — | — |
+| Glance | [Download APK 1.0.202](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-202/glance-202.apk) (89 MB) | 1.0.202 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-202/glance-202.ipa), 10 MB) | — | — | — |
 | Butterfly | [Download APK 1.0.197](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.apk) (88 MB) | 1.0.197 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa), 10 MB) | — | — | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a
