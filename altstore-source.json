@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.206",
-          "buildVersion": "206",
-          "date": "2026-12-29T14:42:40Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-206/glance-206.ipa",
-          "size": 10189482,
-          "localizedDescription": "Glance: the camera grid plays live again",
+          "version": "1.0.207",
+          "buildVersion": "207",
+          "date": "2026-12-29T17:45:20Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.ipa",
+          "size": 10198236,
+          "localizedDescription": "Glance: live tiles keep up with the camera and come back by themselves\nGlance: ask about talk from the app, so the shared Frigate package stays as it is\nGlance: hold to talk through a camera, beside Pan & Tilt\nGlance: many saved positions: the row shows that it goes on, long names take two lines\nGlance: saved positions' names without a regex iOS can't read\nGlance: a Pan & Tilt panel on the camera page, with its saved positions\nGlance: turn the camera from its own page, not from the grid\nGlance: turn a camera from the Live tab",
           "minOSVersion": "15.0"
         }
       ],

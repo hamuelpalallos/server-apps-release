@@ -45,27 +45,41 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 206,
-        "version": "1.0.206",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-206/glance-206.apk",
-        "size": 94630755,
-        "sha256": "bfb7f66e386106ccebe2ef6616314be5c376a4b6cc7d69708564e3294e65e2e3",
-        "date": "2026-12-29T14:42:40.295Z",
-        "commit": "e73aad9034885ec1f4b67df7b8d486b97048f221",
+        "build": 207,
+        "version": "1.0.207",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.apk",
+        "size": 94639607,
+        "sha256": "22b3a49a611add9ed39eb434e2f0d54308c7e8c5f2976efce8944265cb9f9280",
+        "date": "2026-12-29T17:45:20.338Z",
+        "commit": "7413e00f4c8c6e575268ae238590b83408464fce",
         "notes": [
-          "Glance: the camera grid plays live again"
+          "Glance: live tiles keep up with the camera and come back by themselves",
+          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
+          "Glance: hold to talk through a camera, beside Pan & Tilt",
+          "Glance: many saved positions: the row shows that it goes on, long names take two lines",
+          "Glance: saved positions' names without a regex iOS can't read",
+          "Glance: a Pan & Tilt panel on the camera page, with its saved positions",
+          "Glance: turn the camera from its own page, not from the grid",
+          "Glance: turn a camera from the Live tab"
         ]
       },
       "ios": {
-        "build": 206,
-        "version": "1.0.206",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-206/glance-206.ipa",
-        "size": 10189482,
-        "sha256": "ba3616934a12930a97c1e03a1e1f9233c8edba216e5ef3b432bea212fb07ba4a",
-        "date": "2026-12-29T14:42:40.352Z",
-        "commit": "e73aad9034885ec1f4b67df7b8d486b97048f221",
+        "build": 207,
+        "version": "1.0.207",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.ipa",
+        "size": 10198236,
+        "sha256": "9a672e5b78848be69ad69f81e3ee2fcbe4df8aa89e46b200f78d616896863ac8",
+        "date": "2026-12-29T17:45:20.416Z",
+        "commit": "7413e00f4c8c6e575268ae238590b83408464fce",
         "notes": [
-          "Glance: the camera grid plays live again"
+          "Glance: live tiles keep up with the camera and come back by themselves",
+          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
+          "Glance: hold to talk through a camera, beside Pan & Tilt",
+          "Glance: many saved positions: the row shows that it goes on, long names take two lines",
+          "Glance: saved positions' names without a regex iOS can't read",
+          "Glance: a Pan & Tilt panel on the camera page, with its saved positions",
+          "Glance: turn the camera from its own page, not from the grid",
+          "Glance: turn a camera from the Live tab"
         ]
       }
     },
