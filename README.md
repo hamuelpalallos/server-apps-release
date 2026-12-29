@@ -1,18 +1,19 @@
 # Server apps: downloads
 
-The newest builds of Spoty, Glance and Butterfly. This page is rewritten by the Release workflow in `server-apps`
+The newest builds of Spoty, Glance, Butterfly and Haven. This page is rewritten by the Release workflow in `server-apps`
 on every build; nothing here is edited by hand.
 
 | App | Android | iPhone | Mac (Apple silicon) | Windows (x64) | Linux (x64) |
 | --- | --- | --- | --- | --- | --- |
-| Spoty | [Download APK 1.0.200](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.apk) (92 MB) | 1.0.200 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa), 10 MB) | [Download for Mac 1.0.200](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.dmg) (27 MB) | not built yet | not built yet |
-| Glance | [Download APK 1.0.203](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.apk) (90 MB) | 1.0.203 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.ipa), 10 MB) | — | — | — |
-| Butterfly | [Download APK 1.0.197](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.apk) (88 MB) | 1.0.197 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa), 10 MB) | — | — | — |
+| Spoty | [Download APK 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.apk) (92 MB) | 1.0.204 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.ipa), 10 MB) | [Download for Mac 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.dmg) (27 MB) | not built yet | not built yet |
+| Glance | [Download APK 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/glance-204.apk) (90 MB) | 1.0.204 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/glance-204.ipa), 10 MB) | — | — | — |
+| Haven | [Download APK 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.apk) (89 MB) | 1.0.204 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.ipa), 9 MB) | [Download for Mac 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.dmg) (19 MB) | — | — |
+| Butterfly | [Download APK 1.0.204](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.apk) (88 MB) | 1.0.204 via SideStore / AltStore ([IPA](https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.ipa), 10 MB) | — | — | — |
 
 - **Android:** open the APK link on your phone and tap Install. After that the app updates itself (it asks when a
   new build is out; Settings → Check for updates checks right away).
-- **Mac:** open the .dmg and drag Spoty to Applications. The first time, macOS says it can't check the app: open
-  System Settings → Privacy & Security → Open Anyway. After that Spoty updates itself (Spoty → Check for Updates…).
+- **Mac:** open the .dmg and drag the app to Applications. The first time, macOS says it can't check the app: open
+  System Settings → Privacy & Security → Open Anyway. After that the app updates itself (its menu → Check for Updates…).
 - **Windows:** unzip the download and run Setup.exe. Windows SmartScreen may warn about an unknown publisher (the app
   isn't signed with a paid certificate): More info → Run anyway. After that Spoty updates itself (File → Check
   for Updates…).
@@ -41,10 +42,10 @@ always-on Mac (the Mac mini) keeps them signed.
    - iOS 16 and later: Settings → Privacy & Security → Developer Mode → on (the iPhone restarts).
 5. **Add the source:** open AltStore → Sources → + and paste
    `https://cdn.jsdelivr.net/gh/hamuelpalallos/server-apps-release@main/altstore-source.json`.
-   Then install Spoty, Glance or Butterfly from Browse.
+   Then install Spoty, Glance, Butterfly or Haven from Browse.
 
 **Free Apple ID limits:**
-- **Three apps at a time, and AltStore is one of them**, so two of Spoty, Glance and Butterfly at once. To swap,
+- **Three apps at a time, and AltStore is one of them**, so two of Spoty, Glance, Butterfly and Haven at once. To swap,
   deactivate one in My Apps; its data stays.
 - **Apps expire after 7 days unless refreshed.** AltStore refreshes them in the background whenever the iPhone and
   the Mac running AltServer are on the same Wi-Fi. You can also open AltStore → My Apps → Refresh All. If an app

@@ -7,27 +7,35 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.apk",
-        "size": 92782208,
-        "sha256": "462b8662b911fd9d1bf3263affb912d4e81af5b5e5c7dcb09abb1668479fec75",
-        "date": "2026-12-22T06:13:09.565Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.apk",
+        "size": 92782240,
+        "sha256": "f44674e4944edd195df29c026b0961b516060a8fc3030d16f78fa0e81c7b3b48",
+        "date": "2026-12-29T12:53:38.491Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       },
       "ios": {
-        "build": 197,
-        "version": "1.0.197",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa",
-        "size": 10001416,
-        "sha256": "e3ab282a573b300873e359062af1103cbacec50077a186917f3b6a9beaa784ae",
-        "date": "2026-12-22T06:13:09.791Z",
-        "commit": "ed72f523b08e88e7b87391d920f7b6616c6fbd5c",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.ipa",
+        "size": 10001450,
+        "sha256": "074ed3dab5f665932d5116206cac044a624f227f2020d1ce0938f54634b84d90",
+        "date": "2026-12-29T12:53:38.818Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       }
     },
@@ -37,29 +45,35 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 203,
-        "version": "1.0.203",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.apk",
-        "size": 94627651,
-        "sha256": "158403e54fe0e8f4847e157ee735b9700c682e7f759dc3ec91117edc05568e83",
-        "date": "2026-12-29T11:27:03.722Z",
-        "commit": "6b56b2f2c8e897c9d6522cc9cef6b59a7e1b2ed2",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/glance-204.apk",
+        "size": 94627687,
+        "sha256": "83f85b9db3297fa91c1e455a0e9b80830f0e3d2c65e4be5d0a4fc6f6f1cab357",
+        "date": "2026-12-29T12:53:38.608Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Glance: its own notifications on Android, tap to open on iPhone",
-          "Glance: smoother screens, camera taps on Android, easier playback"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       },
       "ios": {
-        "build": 203,
-        "version": "1.0.203",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.ipa",
-        "size": 10187798,
-        "sha256": "168bf36bd450a62d03938a370f1a29c28e8bb5cb0506823bac448fabbc4defde",
-        "date": "2026-12-29T11:27:03.784Z",
-        "commit": "6b56b2f2c8e897c9d6522cc9cef6b59a7e1b2ed2",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/glance-204.ipa",
+        "size": 10187833,
+        "sha256": "72eed6acd2c49c3e1a2e84e3cfb7b198404e4521915503daab6341791599d70b",
+        "date": "2026-12-29T12:53:38.865Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Glance: its own notifications on Android, tap to open on iPhone",
-          "Glance: smoother screens, camera taps on Android, easier playback"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       }
     },
@@ -69,45 +83,120 @@
       "description": "Music from your Jellyfin server.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/spoty.png",
       "android": {
-        "build": 200,
-        "version": "1.0.200",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.apk",
-        "size": 96239227,
-        "sha256": "3943694da3aa914cebf89b1dc4faebd43b720621c2cce8ea20e5cd3ffacf760d",
-        "date": "2026-12-24T16:35:53.485Z",
-        "commit": "584d864a1b346b936a641654da09210b24635729",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.apk",
+        "size": 96239259,
+        "sha256": "0c6016c5fd7b9afb6bdcca80bcd3229a27956501d60211f5512a6a5bb0e0a133",
+        "date": "2026-12-29T12:53:38.768Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Spoty phone: your devices, remote control and moving playback (Connect); README",
-          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
-          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       },
       "ios": {
-        "build": 200,
-        "version": "1.0.200",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa",
-        "size": 10145831,
-        "sha256": "b2149849b5be6fce9f4ff384829acbfdffe293a642221ce541360bd583b1f760",
-        "date": "2026-12-24T16:35:53.532Z",
-        "commit": "584d864a1b346b936a641654da09210b24635729",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.ipa",
+        "size": 10145864,
+        "sha256": "4c2b47e2b4a2026715841c6785934ea671cd454529f2bb925d8208dfabe3b8a6",
+        "date": "2026-12-29T12:53:38.949Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Spoty phone: your devices, remote control and moving playback (Connect); README",
-          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
-          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
         ]
       },
       "mac": {
-        "build": 200,
-        "version": "1.0.200",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.dmg",
-        "size": 27902891,
-        "sha256": "d0222c2ae0895ffac366d2dcecd612032d1af317e13f9b9284ab5ff083fa107d",
-        "date": "2026-12-24T16:35:53.581Z",
-        "commit": "584d864a1b346b936a641654da09210b24635729",
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.dmg",
+        "size": 27902678,
+        "sha256": "0e8b690079da13dbc1b66ed9ff350a23aa166462323ad2fa99bd6d08fcb87c3b",
+        "date": "2026-12-29T12:53:39.055Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
         "notes": [
-          "Spoty phone: your devices, remote control and moving playback (Connect); README",
-          "Spoty web and Mac: devices menu, remote control and moving playback (Connect)",
-          "Spoty Connect: one shared player for an account's devices (engine, companion hub, tests)"
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps"
+        ]
+      }
+    },
+    "haven": {
+      "name": "Haven",
+      "bundleId": "dev.personal.haven",
+      "description": "Your home: rooms, devices, cameras and alerts.",
+      "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/haven.png",
+      "android": {
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.apk",
+        "size": 92979871,
+        "sha256": "4d58e78cea9b594fca8af590ebf9d746cb6b432fa70f7b08e4beba50a5a3436d",
+        "date": "2026-12-29T12:53:38.693Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
+        "notes": [
+          "Glance: its own notifications on Android, tap to open on iPhone",
+          "Haven on phones: readable status bar in light and dark, notices that don't move the page",
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps",
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "Haven: Home Assistant dashboard with Frigate built in"
+        ]
+      },
+      "ios": {
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.ipa",
+        "size": 9607150,
+        "sha256": "433c5c77553db0434a54e0edcdb4ac02154ab607855b030d7631fbcacd7e0243",
+        "date": "2026-12-29T12:53:38.911Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
+        "notes": [
+          "Glance: its own notifications on Android, tap to open on iPhone",
+          "Haven on phones: readable status bar in light and dark, notices that don't move the page",
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps",
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "Haven: Home Assistant dashboard with Frigate built in"
+        ]
+      },
+      "mac": {
+        "build": 204,
+        "version": "1.0.204",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.dmg",
+        "size": 19777047,
+        "sha256": "91f443b34dfe615b034c755ed1c346cf4b52115e8ee172cc6bf4c1312bee2ce4",
+        "date": "2026-12-29T12:53:39.002Z",
+        "commit": "4fb805cac353013d050ff152fcdcff694fcad348",
+        "notes": [
+          "Glance: its own notifications on Android, tap to open on iPhone",
+          "Haven: forgot-password links by email, on the web page and in the apps",
+          "Haven for the Mac, and Haven in the shared release (iPhone, Android and Mac)",
+          "Haven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity",
+          "Haven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set",
+          "Haven client: sign-in with two-factor, live rooms and device control for the coming apps",
+          "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
+          "Media Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty",
+          "Haven: Home Assistant dashboard with Frigate built in",
+          "Spoty desktop: karaoke on this computer"
         ]
       }
     }

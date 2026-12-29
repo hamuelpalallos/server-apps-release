@@ -15,12 +15,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.200",
-          "buildVersion": "200",
-          "date": "2026-12-24T16:35:53Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-200/spoty-200.ipa",
-          "size": 10145831,
-          "localizedDescription": "Spoty phone: your devices, remote control and moving playback (Connect); README\nSpoty web and Mac: devices menu, remote control and moving playback (Connect)\nSpoty Connect: one shared player for an account's devices (engine, companion hub, tests)",
+          "version": "1.0.204",
+          "buildVersion": "204",
+          "date": "2026-12-29T12:53:38Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/spoty-204.ipa",
+          "size": 10145864,
+          "localizedDescription": "Haven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps",
           "minOSVersion": "15.0"
         }
       ],
@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.203",
-          "buildVersion": "203",
-          "date": "2026-12-29T11:27:03Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-203/glance-203.ipa",
-          "size": 10187798,
-          "localizedDescription": "Glance: its own notifications on Android, tap to open on iPhone\nGlance: smoother screens, camera taps on Android, easier playback",
+          "version": "1.0.204",
+          "buildVersion": "204",
+          "date": "2026-12-29T12:53:38Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/glance-204.ipa",
+          "size": 10187833,
+          "localizedDescription": "Haven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps",
           "minOSVersion": "15.0"
         }
       ],
@@ -63,6 +63,34 @@
       }
     },
     {
+      "name": "Haven",
+      "bundleIdentifier": "dev.personal.haven",
+      "developerName": "Server apps",
+      "subtitle": "Your home: rooms, devices, cameras and alerts.",
+      "localizedDescription": "Your home: rooms, devices, cameras and alerts.",
+      "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/haven.png",
+      "tintColor": "#f26b3a",
+      "versions": [
+        {
+          "version": "1.0.204",
+          "buildVersion": "204",
+          "date": "2026-12-29T12:53:38Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.ipa",
+          "size": 9607150,
+          "localizedDescription": "Glance: its own notifications on Android, tap to open on iPhone\nHaven on phones: readable status bar in light and dark, notices that don't move the page\nHaven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps\nHaven: optional two-factor sign-in, health check, Frigate self-signed certificate\nMedia Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty\nHaven: Home Assistant dashboard with Frigate built in",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Haven connects to your Haven server on your home network.",
+          "NSMicrophoneUsageDescription": "Haven uses the microphone for two-way audio, so you can talk through your cameras.",
+          "NSPhotoLibraryAddUsageDescription": "Haven saves the camera pictures you choose to your photo library."
+        }
+      }
+    },
+    {
       "name": "Butterfly",
       "bundleIdentifier": "dev.personal.butterfly",
       "developerName": "Server apps",
@@ -72,12 +100,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.197",
-          "buildVersion": "197",
-          "date": "2026-12-22T06:13:09Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-197/butterfly-197.ipa",
-          "size": 10001416,
-          "localizedDescription": "Haven: optional two-factor sign-in, health check, Frigate self-signed certificate",
+          "version": "1.0.204",
+          "buildVersion": "204",
+          "date": "2026-12-29T12:53:38Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.ipa",
+          "size": 10001450,
+          "localizedDescription": "Haven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps",
           "minOSVersion": "15.0"
         }
       ],
