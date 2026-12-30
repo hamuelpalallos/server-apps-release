@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.204",
-          "buildVersion": "204",
-          "date": "2026-12-29T12:53:38Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/haven-204.ipa",
-          "size": 9607150,
-          "localizedDescription": "Glance: its own notifications on Android, tap to open on iPhone\nHaven on phones: readable status bar in light and dark, notices that don't move the page\nHaven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps\nHaven: optional two-factor sign-in, health check, Frigate self-signed certificate\nMedia Hub: one dashboard for Jellyfin, Seerr, the *arr apps, qBittorrent and Spoty\nHaven: Home Assistant dashboard with Frigate built in",
+          "version": "1.0.208",
+          "buildVersion": "208",
+          "date": "2026-12-30T06:23:50Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-208/haven-208.ipa",
+          "size": 9607193,
+          "localizedDescription": "Haven web: fix cards that cut their own text, the see-through tab bar and missing icons\nGlance: ask about talk from the app, so the shared Frigate package stays as it is\nGlance: hold to talk through a camera, beside Pan & Tilt\nGlance: keep the server clock in the app\nGlance: go by the server's time, so a wrong device clock can't break playback",
           "minOSVersion": "15.0"
         }
       ],
