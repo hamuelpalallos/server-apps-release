@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.208",
-          "buildVersion": "208",
-          "date": "2026-12-30T06:23:50Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-208/haven-208.ipa",
-          "size": 9607193,
-          "localizedDescription": "Haven web: fix cards that cut their own text, the see-through tab bar and missing icons\nGlance: ask about talk from the app, so the shared Frigate package stays as it is\nGlance: hold to talk through a camera, beside Pan & Tilt\nGlance: keep the server clock in the app\nGlance: go by the server's time, so a wrong device clock can't break playback",
+          "version": "1.0.209",
+          "buildVersion": "209",
+          "date": "2026-12-30T15:53:59Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.ipa",
+          "size": 9607203,
+          "localizedDescription": "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps",
           "minOSVersion": "15.0"
         }
       ],

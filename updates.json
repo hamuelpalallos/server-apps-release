@@ -143,51 +143,39 @@
       "description": "Your home: rooms, devices, cameras and alerts.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/haven.png",
       "android": {
-        "build": 208,
-        "version": "1.0.208",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-208/haven-208.apk",
-        "size": 92979911,
-        "sha256": "6f8779b22e654ef962f0e74812b738570016aaefdf644902e3442afa3b48c669",
-        "date": "2026-12-30T06:23:50.380Z",
-        "commit": "295ddb7f404316e1cb4629d6a2c2f96973821078",
+        "build": 209,
+        "version": "1.0.209",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.apk",
+        "size": 92979927,
+        "sha256": "2774435171ce6a667bf39c1c17fd382732b310b1d645021741f6ee7d9d3f5d5f",
+        "date": "2026-12-30T15:53:59.118Z",
+        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
         "notes": [
-          "Haven web: fix cards that cut their own text, the see-through tab bar and missing icons",
-          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
-          "Glance: hold to talk through a camera, beside Pan & Tilt",
-          "Glance: keep the server clock in the app",
-          "Glance: go by the server's time, so a wrong device clock can't break playback"
+          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
         ]
       },
       "ios": {
-        "build": 208,
-        "version": "1.0.208",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-208/haven-208.ipa",
-        "size": 9607193,
-        "sha256": "5feb7b125f62bef7132163e9d85bd726fcb93deea874ab87b3a770790a33a8d4",
-        "date": "2026-12-30T06:23:50.458Z",
-        "commit": "295ddb7f404316e1cb4629d6a2c2f96973821078",
+        "build": 209,
+        "version": "1.0.209",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.ipa",
+        "size": 9607203,
+        "sha256": "34646a0bedad1d6c5336a3a6522ee49900c4ba14b120f75e60bb0aa576cf0b56",
+        "date": "2026-12-30T15:53:59.193Z",
+        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
         "notes": [
-          "Haven web: fix cards that cut their own text, the see-through tab bar and missing icons",
-          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
-          "Glance: hold to talk through a camera, beside Pan & Tilt",
-          "Glance: keep the server clock in the app",
-          "Glance: go by the server's time, so a wrong device clock can't break playback"
+          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
         ]
       },
       "mac": {
-        "build": 208,
-        "version": "1.0.208",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-208/haven-208.dmg",
-        "size": 19776113,
-        "sha256": "6dac89211bfca1778d3e9c1091e1bba86d50ec5358f9ed1b01af6a52ed126af0",
-        "date": "2026-12-30T06:23:50.521Z",
-        "commit": "295ddb7f404316e1cb4629d6a2c2f96973821078",
+        "build": 209,
+        "version": "1.0.209",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.dmg",
+        "size": 19895024,
+        "sha256": "081558bbab84d36f024e654865620142c4e24c553f18dfb8dc8f8af8ef304eaa",
+        "date": "2026-12-30T15:53:59.256Z",
+        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
         "notes": [
-          "Haven web: fix cards that cut their own text, the see-through tab bar and missing icons",
-          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
-          "Glance: hold to talk through a camera, beside Pan & Tilt",
-          "Glance: keep the server clock in the app",
-          "Glance: go by the server's time, so a wrong device clock can't break playback"
+          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
         ]
       }
     }
