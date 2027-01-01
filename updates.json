@@ -7,27 +7,43 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 211,
-        "version": "1.0.211",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.apk",
-        "size": 92788424,
-        "sha256": "139337c4a184d5686d3f6cf351a21df5eabcf32be2556044504bd08d482c4b61",
-        "date": "2027-01-01T08:34:00.456Z",
-        "commit": "6622fb7c26ab99a19d1201c6e59068a514765773",
+        "build": 212,
+        "version": "1.0.212",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-212/butterfly-212.apk",
+        "size": 92795356,
+        "sha256": "a2457365fbd6a7a01579084badc1bff2f8fdc5fe516141e364d4880ab91cbb77",
+        "date": "2027-01-01T11:28:45.540Z",
+        "commit": "274d57e2a0e5bee7fdb3155b8c3b452d35ee8794",
         "notes": [
-          "Butterfly: add a receipt when creating, cloning or editing an expense"
+          "Butterfly phone: the password and server fields are components of their own",
+          "Butterfly phone: the time picker takes one value; the sign-in buttons call functions",
+          "Butterfly phone: show the password; the server address starts with https://",
+          "Butterfly phone: one Recurring page, with what adds itself",
+          "Butterfly phone: times and dates in words, with a switch",
+          "Butterfly phone: receipts fill a copy or an edit, several at once, the time, and an X on each field",
+          "Butterfly phone: templates never overwrite the ones made on the web",
+          "Butterfly SDK: receipt rules shared with the web, dates in words, template merging, recurring marks",
+          "Butterfly: search everything on a transaction, sort by any column, show created and updated"
         ]
       },
       "ios": {
-        "build": 211,
-        "version": "1.0.211",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.ipa",
-        "size": 10007649,
-        "sha256": "efa45673a79347589c8df67b24e5153ca83e07c8c935f3e125fc2429f0d6bc78",
-        "date": "2027-01-01T08:34:00.510Z",
-        "commit": "6622fb7c26ab99a19d1201c6e59068a514765773",
+        "build": 212,
+        "version": "1.0.212",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-212/butterfly-212.ipa",
+        "size": 10014507,
+        "sha256": "965e1aa16aede8f23f30797743601fbb37e5c01b7c14872440c8e7cecc5c9f53",
+        "date": "2027-01-01T11:28:45.597Z",
+        "commit": "274d57e2a0e5bee7fdb3155b8c3b452d35ee8794",
         "notes": [
-          "Butterfly: add a receipt when creating, cloning or editing an expense"
+          "Butterfly phone: the password and server fields are components of their own",
+          "Butterfly phone: the time picker takes one value; the sign-in buttons call functions",
+          "Butterfly phone: show the password; the server address starts with https://",
+          "Butterfly phone: one Recurring page, with what adds itself",
+          "Butterfly phone: times and dates in words, with a switch",
+          "Butterfly phone: receipts fill a copy or an edit, several at once, the time, and an X on each field",
+          "Butterfly phone: templates never overwrite the ones made on the web",
+          "Butterfly SDK: receipt rules shared with the web, dates in words, template merging, recurring marks",
+          "Butterfly: search everything on a transaction, sort by any column, show created and updated"
         ]
       }
     },

@@ -100,12 +100,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.211",
-          "buildVersion": "211",
-          "date": "2027-01-01T08:34:00Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.ipa",
-          "size": 10007649,
-          "localizedDescription": "Butterfly: add a receipt when creating, cloning or editing an expense",
+          "version": "1.0.212",
+          "buildVersion": "212",
+          "date": "2027-01-01T11:28:45Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-212/butterfly-212.ipa",
+          "size": 10014507,
+          "localizedDescription": "Butterfly phone: the password and server fields are components of their own\nButterfly phone: the time picker takes one value; the sign-in buttons call functions\nButterfly phone: show the password; the server address starts with https://\nButterfly phone: one Recurring page, with what adds itself\nButterfly phone: times and dates in words, with a switch\nButterfly phone: receipts fill a copy or an edit, several at once, the time, and an X on each field\nButterfly phone: templates never overwrite the ones made on the web\nButterfly SDK: receipt rules shared with the web, dates in words, template merging, recurring marks\nButterfly: search everything on a transaction, sort by any column, show created and updated",
           "minOSVersion": "15.0"
         }
       ],
