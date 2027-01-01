@@ -100,12 +100,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.204",
-          "buildVersion": "204",
-          "date": "2026-12-29T12:53:38Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-204/butterfly-204.ipa",
-          "size": 10001450,
-          "localizedDescription": "Haven: forgot-password links by email, on the web page and in the apps\nHaven for the Mac, and Haven in the shared release (iPhone, Android and Mac)\nHaven for iPhone and Android: rooms as lit windows, devices, live cameras, scenes and activity\nHaven: keep the apps signed in while used, and don't stop the server when no Home Assistant token is set\nHaven client: sign-in with two-factor, live rooms and device control for the coming apps",
+          "version": "1.0.210",
+          "buildVersion": "210",
+          "date": "2027-01-01T08:05:13Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-210/butterfly-210.ipa",
+          "size": 10007453,
+          "localizedDescription": "Butterfly: paste a receipt when creating a transaction\nButterfly: pick both accounts on an expense, trace a transaction, filter the list",
           "minOSVersion": "15.0"
         }
       ],
