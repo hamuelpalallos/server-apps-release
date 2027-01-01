@@ -7,29 +7,27 @@
       "description": "Your Butterfly budget and transactions.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/butterfly.png",
       "android": {
-        "build": 210,
-        "version": "1.0.210",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-210/butterfly-210.apk",
-        "size": 92788228,
-        "sha256": "8d1139a0c6e36b8f85865d79ab04513037ad7d20210e90310e3daae731b2c99a",
-        "date": "2027-01-01T08:05:13.303Z",
-        "commit": "655d21f9512b7c40406dcbdc82e84e471fe41d13",
+        "build": 211,
+        "version": "1.0.211",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.apk",
+        "size": 92788424,
+        "sha256": "139337c4a184d5686d3f6cf351a21df5eabcf32be2556044504bd08d482c4b61",
+        "date": "2027-01-01T08:34:00.456Z",
+        "commit": "6622fb7c26ab99a19d1201c6e59068a514765773",
         "notes": [
-          "Butterfly: paste a receipt when creating a transaction",
-          "Butterfly: pick both accounts on an expense, trace a transaction, filter the list"
+          "Butterfly: add a receipt when creating, cloning or editing an expense"
         ]
       },
       "ios": {
-        "build": 210,
-        "version": "1.0.210",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-210/butterfly-210.ipa",
-        "size": 10007453,
-        "sha256": "b9b31281fda0811ed368ee617ccbae3cbc6bec1a99696510f263be40bd7ab6bc",
-        "date": "2027-01-01T08:05:13.374Z",
-        "commit": "655d21f9512b7c40406dcbdc82e84e471fe41d13",
+        "build": 211,
+        "version": "1.0.211",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.ipa",
+        "size": 10007649,
+        "sha256": "efa45673a79347589c8df67b24e5153ca83e07c8c935f3e125fc2429f0d6bc78",
+        "date": "2027-01-01T08:34:00.510Z",
+        "commit": "6622fb7c26ab99a19d1201c6e59068a514765773",
         "notes": [
-          "Butterfly: paste a receipt when creating a transaction",
-          "Butterfly: pick both accounts on an expense, trace a transaction, filter the list"
+          "Butterfly: add a receipt when creating, cloning or editing an expense"
         ]
       }
     },

@@ -100,12 +100,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.210",
-          "buildVersion": "210",
-          "date": "2027-01-01T08:05:13Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-210/butterfly-210.ipa",
-          "size": 10007453,
-          "localizedDescription": "Butterfly: paste a receipt when creating a transaction\nButterfly: pick both accounts on an expense, trace a transaction, filter the list",
+          "version": "1.0.211",
+          "buildVersion": "211",
+          "date": "2027-01-01T08:34:00Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-211/butterfly-211.ipa",
+          "size": 10007649,
+          "localizedDescription": "Butterfly: add a receipt when creating, cloning or editing an expense",
           "minOSVersion": "15.0"
         }
       ],
