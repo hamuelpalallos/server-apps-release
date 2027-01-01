@@ -41,12 +41,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.207",
-          "buildVersion": "207",
-          "date": "2026-12-29T17:45:20Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.ipa",
-          "size": 10198236,
-          "localizedDescription": "Glance: live tiles keep up with the camera and come back by themselves\nGlance: ask about talk from the app, so the shared Frigate package stays as it is\nGlance: hold to talk through a camera, beside Pan & Tilt\nGlance: many saved positions: the row shows that it goes on, long names take two lines\nGlance: saved positions' names without a regex iOS can't read\nGlance: a Pan & Tilt panel on the camera page, with its saved positions\nGlance: turn the camera from its own page, not from the grid\nGlance: turn a camera from the Live tab",
+          "version": "1.0.213",
+          "buildVersion": "213",
+          "date": "2027-01-01T18:09:36Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/glance-213.ipa",
+          "size": 10205034,
+          "localizedDescription": "Glance and Haven: cameras that are off or have no picture go to the end\nGlance: the panel's X no longer sits on the Talk tab\nGlance: a history timeline that follows your finger, stays where you let go and shows previews",
           "minOSVersion": "15.0"
         }
       ],
@@ -72,12 +72,12 @@
       "tintColor": "#f26b3a",
       "versions": [
         {
-          "version": "1.0.209",
-          "buildVersion": "209",
-          "date": "2026-12-30T15:53:59Z",
-          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.ipa",
-          "size": 9607203,
-          "localizedDescription": "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps",
+          "version": "1.0.213",
+          "buildVersion": "213",
+          "date": "2027-01-01T18:09:36Z",
+          "downloadURL": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/haven-213.ipa",
+          "size": 9608418,
+          "localizedDescription": "Haven's camera order test: an address Haven accepts\nGlance and Haven: cameras that are off or have no picture go to the end",
           "minOSVersion": "15.0"
         }
       ],

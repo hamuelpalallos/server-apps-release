@@ -53,41 +53,31 @@
       "description": "Your Frigate cameras, alerts and detections.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/glance.png",
       "android": {
-        "build": 207,
-        "version": "1.0.207",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.apk",
-        "size": 94639607,
-        "sha256": "22b3a49a611add9ed39eb434e2f0d54308c7e8c5f2976efce8944265cb9f9280",
-        "date": "2026-12-29T17:45:20.338Z",
-        "commit": "7413e00f4c8c6e575268ae238590b83408464fce",
+        "build": 213,
+        "version": "1.0.213",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/glance-213.apk",
+        "size": 94646447,
+        "sha256": "9f270a8e9b93aca19caf0c666ee1559a553d13d3635aac01553bfc99e886055d",
+        "date": "2027-01-01T18:09:36.450Z",
+        "commit": "144e1fad3e03598163ca8f0b6dc67eb2355b883d",
         "notes": [
-          "Glance: live tiles keep up with the camera and come back by themselves",
-          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
-          "Glance: hold to talk through a camera, beside Pan & Tilt",
-          "Glance: many saved positions: the row shows that it goes on, long names take two lines",
-          "Glance: saved positions' names without a regex iOS can't read",
-          "Glance: a Pan & Tilt panel on the camera page, with its saved positions",
-          "Glance: turn the camera from its own page, not from the grid",
-          "Glance: turn a camera from the Live tab"
+          "Glance and Haven: cameras that are off or have no picture go to the end",
+          "Glance: the panel's X no longer sits on the Talk tab",
+          "Glance: a history timeline that follows your finger, stays where you let go and shows previews"
         ]
       },
       "ios": {
-        "build": 207,
-        "version": "1.0.207",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-207/glance-207.ipa",
-        "size": 10198236,
-        "sha256": "9a672e5b78848be69ad69f81e3ee2fcbe4df8aa89e46b200f78d616896863ac8",
-        "date": "2026-12-29T17:45:20.416Z",
-        "commit": "7413e00f4c8c6e575268ae238590b83408464fce",
+        "build": 213,
+        "version": "1.0.213",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/glance-213.ipa",
+        "size": 10205034,
+        "sha256": "f35a2fda1a7fa82650d7c4cf8ed06c9627bb4db5c10970d1684f7df590a22310",
+        "date": "2027-01-01T18:09:36.586Z",
+        "commit": "144e1fad3e03598163ca8f0b6dc67eb2355b883d",
         "notes": [
-          "Glance: live tiles keep up with the camera and come back by themselves",
-          "Glance: ask about talk from the app, so the shared Frigate package stays as it is",
-          "Glance: hold to talk through a camera, beside Pan & Tilt",
-          "Glance: many saved positions: the row shows that it goes on, long names take two lines",
-          "Glance: saved positions' names without a regex iOS can't read",
-          "Glance: a Pan & Tilt panel on the camera page, with its saved positions",
-          "Glance: turn the camera from its own page, not from the grid",
-          "Glance: turn a camera from the Live tab"
+          "Glance and Haven: cameras that are off or have no picture go to the end",
+          "Glance: the panel's X no longer sits on the Talk tab",
+          "Glance: a history timeline that follows your finger, stays where you let go and shows previews"
         ]
       }
     },
@@ -151,39 +141,42 @@
       "description": "Your home: rooms, devices, cameras and alerts.",
       "iconURL": "https://raw.githubusercontent.com/hamuelpalallos/server-apps-release/main/icons/haven.png",
       "android": {
-        "build": 209,
-        "version": "1.0.209",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.apk",
-        "size": 92979927,
-        "sha256": "2774435171ce6a667bf39c1c17fd382732b310b1d645021741f6ee7d9d3f5d5f",
-        "date": "2026-12-30T15:53:59.118Z",
-        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
+        "build": 213,
+        "version": "1.0.213",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/haven-213.apk",
+        "size": 92981167,
+        "sha256": "1056020c084c48c84690e121082b4ed208a843c22c6fe5a22b649c00996b7adf",
+        "date": "2027-01-01T18:09:36.535Z",
+        "commit": "144e1fad3e03598163ca8f0b6dc67eb2355b883d",
         "notes": [
-          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
+          "Haven's camera order test: an address Haven accepts",
+          "Glance and Haven: cameras that are off or have no picture go to the end"
         ]
       },
       "ios": {
-        "build": 209,
-        "version": "1.0.209",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.ipa",
-        "size": 9607203,
-        "sha256": "34646a0bedad1d6c5336a3a6522ee49900c4ba14b120f75e60bb0aa576cf0b56",
-        "date": "2026-12-30T15:53:59.193Z",
-        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
+        "build": 213,
+        "version": "1.0.213",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/haven-213.ipa",
+        "size": 9608418,
+        "sha256": "6007f38971534d77fcb9c51bffb8841842038385a05c9b86f0e34f8210a164ce",
+        "date": "2027-01-01T18:09:36.635Z",
+        "commit": "144e1fad3e03598163ca8f0b6dc67eb2355b883d",
         "notes": [
-          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
+          "Haven's camera order test: an address Haven accepts",
+          "Glance and Haven: cameras that are off or have no picture go to the end"
         ]
       },
       "mac": {
-        "build": 209,
-        "version": "1.0.209",
-        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-209/haven-209.dmg",
-        "size": 19895024,
-        "sha256": "081558bbab84d36f024e654865620142c4e24c553f18dfb8dc8f8af8ef304eaa",
-        "date": "2026-12-30T15:53:59.256Z",
-        "commit": "5769ca88cc937da534c8c15cd00263c1c51a6690",
+        "build": 213,
+        "version": "1.0.213",
+        "url": "https://github.com/hamuelpalallos/server-apps-release/releases/download/build-213/haven-213.dmg",
+        "size": 19899422,
+        "sha256": "dd75d0094219398ca10f6b89ebabf5abf7ecc74c619316153c2b7ef3c2b31f0f",
+        "date": "2027-01-01T18:09:36.689Z",
+        "commit": "144e1fad3e03598163ca8f0b6dc67eb2355b883d",
         "notes": [
-          "fix(haven): show whole names and alerts in the iPhone, Android and Mac apps"
+          "Haven's camera order test: an address Haven accepts",
+          "Glance and Haven: cameras that are off or have no picture go to the end"
         ]
       }
     }
